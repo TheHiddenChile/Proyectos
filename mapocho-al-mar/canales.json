@@ -39,6 +39,11 @@
    "BioBioChile",
    "BioBioChile",
    "https://www.biobiochile.cl/"
+  ],
+  "M15B": [
+   "ACHIPIA, minuta 15 actualizada al 27 de diciembre",
+   "ACHIPIA, report 15, updated 27 December",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
   ]
  },
  "canales": [
@@ -57,10 +62,10 @@
     "M15"
    ],
    "ultimo": [
-    0.22,
-    null,
+    0.21,
+    0.254,
     "2026-12-26",
-    "BB"
+    "M15B"
    ],
    "nota": null
   },
@@ -82,8 +87,8 @@
     "M14"
    ],
    "nota": [
-    "seco desde el 23",
-    "dry since the 23rd"
+    "seco desde el 23; volvió a tener agua el 26",
+    "dry since the 23rd; water again on the 26th"
    ]
   },
   {

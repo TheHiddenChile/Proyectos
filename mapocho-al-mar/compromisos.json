@@ -10,10 +10,10 @@
     "Measure water at the irrigation intakes"
    ],
    "texto": [
-    "La Sociedad Nacional de Agricultura se lo pidió a la autoridad. ACHIPIA informó mediciones nuevas en 12 tomas el 24 y 25 de diciembre, pero no encontré una tabla con el resultado de cada una.",
-    "Requested by the national farmers' association. ACHIPIA reported new measurements at 12 intakes on 24 and 25 December, but I found no table with each result."
+    "Lo pidió la Sociedad Nacional de Agricultura. ACHIPIA informó muestreos hasta el 26 de diciembre: 68 de 80 mediciones de manganeso superaban la norma de riego. No encontré una tabla con el resultado de cada toma.",
+    "Requested by the national farmers' association. ACHIPIA reported sampling up to 26 December: 68 of 80 manganese readings exceeded the irrigation standard. I found no table with each intake's result."
    ],
-   "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf"
+   "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
   },
   {
    "fecha": "2026-12-09",
@@ -46,16 +46,16 @@
   {
    "fecha": "2026-12-21",
    "estado": "P",
-   "vence": "",
+   "vence": "2027-03-31",
    "titulo": [
     "Vigilar el río y la vida en sus sedimentos durante tres meses",
     "Monitor the river and life in its sediment for three months"
    ],
    "texto": [
-    "Lo anunció el Ministerio del Medio Ambiente. No encontré resultados publicados.",
-    "Announced by the Environment Ministry. I found no published results."
+    "El Ministerio del Medio Ambiente detalló el plan: nueve estaciones, desde el estero San Francisco hasta la desembocadura del Maipo, y un informe a fines de marzo de 2027. No encontré resultados publicados.",
+    "The Environment Ministry detailed the plan: nine stations, from San Francisco creek to the mouth of the Maipo, and a report at the end of March 2027. I found no published results."
    ],
-   "fuente": "https://mma.gob.cl/ministerio-del-medio-ambiente-anuncia-tres-nuevas-medidas-para-evaluar-los-impactos-ambientales-de-las-descargas-del-proyecto-los-bronces-de-anglo-american-sur-s-a/"
+   "fuente": "https://eldesconcierto.cl/medio-ambiente/gobierno-activa-plan-ambiental-cuenca-mapocho-maipo-derrames-los-bronces-habra-informe-marzo-2027-n5465296"
   },
   {
    "fecha": "2026-12-22",

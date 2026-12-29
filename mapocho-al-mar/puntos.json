@@ -40,6 +40,11 @@
    "La Tercera, dato del Gobierno",
    "La Tercera, government figure",
    "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+  ],
+  "A2": [
+   "ACHIPIA, minuta 15 actualizada al 27 de diciembre",
+   "ACHIPIA, report 15, updated 27 December",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
   ]
  },
  "puntos": [
@@ -192,7 +197,7 @@
    "ultimo": [
     1.1,
     "2026-12-26",
-    "BB"
+    "A2"
    ]
   },
   {

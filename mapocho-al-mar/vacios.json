@@ -196,6 +196,18 @@
    "El 17 de diciembre la DGA midió 0,875 mg/L de manganeso tras la junta con el estero Las Hualtatas. Es anterior a la mayor descarga.",
    "On 17 December the water authority measured 0.875 mg/L of manganese below the Las Hualtatas creek junction. That predates the largest discharge.",
    "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20424-26.pdf"
+  ],
+  [
+   "P",
+   "Canal Las Mercedes: 0,21 mg/L de manganeso y 0,254 de cobre el 26 de diciembre a las 17:00, con el riego ya abierto. Ambos siguen sobre la norma de riego de 0,2.",
+   "Las Mercedes canal: 0.21 mg/L of manganese and 0.254 of copper on 26 December at 17:00, with irrigation already open. Both remain above the irrigation standard of 0.2.",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
+  ],
+  [
+   "P",
+   "Canal Las Mercedes: 0,21 mg/L de manganeso el 26 de diciembre, apenas sobre la norma de riego de 0,2, y 0,254 de cobre. El canal Esperanza Bajo volvió a tener agua ese día; no encontré su valor de manganeso con fecha.",
+   "Las Mercedes canal: 0.21 mg/L of manganese on 26 December, just above the irrigation standard of 0.2, and 0.254 of copper. Esperanza Bajo canal had water again that day; I found no dated manganese value for it.",
+   "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
   ]
  ],
  "comunas": {
@@ -221,7 +233,7 @@
   },
   "Curacaví": {
    "llave": 4,
-   "riego": 6,
+   "riego": 34,
    "suelo": 7,
    "pozos": 8
   },
@@ -284,7 +296,7 @@
   "Maipú": {
    "rio": 3,
    "llave": 4,
-   "riego": 6,
+   "riego": 34,
    "suelo": 7,
    "pozos": 8,
    "sed": 5,
@@ -292,7 +304,7 @@
   },
   "María Pinto": {
    "llave": 4,
-   "riego": 6,
+   "riego": 34,
    "suelo": 19,
    "pozos": 20
   },
@@ -312,7 +324,7 @@
   "Padre Hurtado": {
    "rio": 3,
    "llave": 4,
-   "riego": 23,
+   "riego": 35,
    "suelo": 7,
    "pozos": 20,
    "sed": 5,
