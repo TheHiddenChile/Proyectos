@@ -78,8 +78,8 @@ for n in noms^set(zo): err.append(f'zonas.json y areas.json no calzan: {n}')
 for n,z in zo.items():
     if any(len(r)<4 or not all(-72.5<x<-69.5 and -34.5<y<-32.5 for x,y in r) for k in 'gz' for r in z[k]): err.append(f'zona {n}: contorno inválido o fuera de la región')
 tu=json.loads((R/'turismo.json').read_text('utf8'))
-if not tu['fuente'].startswith('https://www.sernatur.cl/'): err.append('turismo.json: fuente inesperada')
-for n,c,k,j,x,y in tu['atractivos']:
+if not tu['fuente'].startswith('https://lineasdebasepublicas.mma.gob.cl/'): err.append('turismo.json: fuente inesperada')
+for n,c,k,j,x,y,_ in tu['atractivos']:
     if k not in 'SQ' or j not in 'INRL' or re.search(r'[<>{}]',n+c) or not(-72.3<x<-70.2 and -34.4<y<-32.7): err.append(f'turismo {n}: dato inválido')
 ec=json.loads((R/'ecos.json').read_text('utf8'))
 for e in ec['eco']:

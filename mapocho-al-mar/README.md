@@ -30,7 +30,7 @@ Un vínculo no significa que el agua de la llave esté contaminada. Los análisi
 | Qué falta medir | Revisión propia de fuentes públicas. «No encontré» no prueba que la medición no exista |
 | Comunas por vigilar | Cruce propio, sin mediciones que confirmen un daño |
 | Zona de impacto en ecosistemas | Franja referencial propia. Los plazos son posibilidades, según casos estudiados en otros ríos; no son un pronóstico |
-| Atractivos turísticos | Registro de Sernatur, versión 2020. No indica si hoy están abiertos |
+| Atractivos turísticos | Registro de Sernatur, publicado como dato abierto (CC0) por el Ministerio del Medio Ambiente. No indica si hoy están abiertos |
 
 La fecha de corte está en `datos.json`. Cada actualización se propone en un *pull request* y el autor la aprueba antes de publicarla.
 
@@ -48,7 +48,7 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
 - `especies.json`: especies destacadas, con categoría de conservación, si viven solo en Chile, dónde se registraron y su fuente.
 - `ecos.json`: siete ecosistemas y las aguas subterráneas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
-- `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud y latitud.
+- `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud, latitud y tipo. `fiestas`: selección de fiestas del río y la costa.
 - `vida.json`: cierres y reaperturas (`T`) y balnearios históricos (`H`).
 - `puntos.json`: manganeso en doce lugares, en veces la norma de riego: valor más alto y último, con fecha y fuente.
 - `metales.json`: cobre y cadmio total en Los Almendros, primera muestra de cada día, con su norma de riego y el contraste de la DGA.
@@ -107,7 +107,7 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 - Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
 - Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
 - Contornos de áreas protegidas: © colaboradores de OpenStreetMap, ODbL.
-- Turismo: [atractivos turísticos de Sernatur](https://www.sernatur.cl/destinos/), versión 2020.
+- Turismo: [atractivos turísticos de Sernatur](https://lineasdebasepublicas.mma.gob.cl/datos_abiertos/dataset/atractivos-turisticos), versión 2020.
 - Observaciones de especies: proyecto RIO MAPOCHO en [iNaturalist](https://www.inaturalist.org/projects/rio-mapocho-75c1d6d4-1005-4ac8-9744-7f05c49546d4). Solo se usan conteos.
 - Calidad del agua: [Laboratorio Ambiental de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/), [Reporte Mapocho](https://www.gob.cl/reportemapocho/), ACHIPIA, PUCV y UPLA. Parte de la recopilación por punto viene de mapocho_sim.
 - Prensa y organismos: enlazados en el panel, en "Fuentes y límites".

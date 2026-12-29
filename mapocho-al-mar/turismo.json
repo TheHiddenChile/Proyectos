@@ -1,6 +1,4 @@
 {
-"fuente": "https://www.sernatur.cl/destinos/",
-"version": "2020",
 "atractivos": [
 [
 "Acantilados de Mostazal",
@@ -8,7 +6,11 @@
 "S",
 "R",
 -71.6314,
--33.6467
+-33.6467,
+[
+"Acantilado",
+"Cliff"
+]
 ],
 [
 "Balneario El Tabo",
@@ -16,7 +18,11 @@
 "S",
 "N",
 -71.6676,
--33.4576
+-33.4576,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Balneario Las Cruces",
@@ -24,7 +30,11 @@
 "S",
 "N",
 -71.6221,
--33.4959
+-33.4959,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Balneario Rocas de Santo Domingo",
@@ -32,7 +42,11 @@
 "S",
 "R",
 -71.6287,
--33.6357
+-33.6357,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Caleta El Quisco",
@@ -40,7 +54,11 @@
 "S",
 "L",
 -71.6983,
--33.3945
+-33.3945,
+[
+"Bahía o caleta",
+"Bay or cove"
+]
 ],
 [
 "Caleta Pintor Pacheco Altamirano",
@@ -48,7 +66,11 @@
 "S",
 "R",
 -71.6161,
--33.581
+-33.581,
+[
+"Bahía o caleta",
+"Bay or cove"
+]
 ],
 [
 "Caleta Tunquén",
@@ -56,7 +78,11 @@
 "S",
 "L",
 -71.6532,
--33.295
+-33.295,
+[
+"Bahía o caleta",
+"Bay or cove"
+]
 ],
 [
 "Casa de Pablo Neruda, Isla Negra",
@@ -64,7 +90,11 @@
 "Q",
 "I",
 -71.684,
--33.4428
+-33.4428,
+[
+"Museo, monumento histórico",
+"Museum, historic monument"
+]
 ],
 [
 "Cuncumén",
@@ -72,7 +102,11 @@
 "Q",
 "L",
 -71.4235,
--33.7352
+-33.7352,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
 ],
 [
 "Desembocadura del Río Rapel",
@@ -80,7 +114,11 @@
 "S",
 "R",
 -71.8325,
--33.9035
+-33.9035,
+[
+"Río o estero",
+"River or creek"
+]
 ],
 [
 "Desembocadura Río Maipo",
@@ -88,7 +126,11 @@
 "S",
 "R",
 -71.6279,
--33.6137
+-33.6137,
+[
+"Río o estero",
+"River or creek"
+]
 ],
 [
 "El Tabo",
@@ -96,7 +138,11 @@
 "Q",
 "R",
 -71.6659,
--33.4557
+-33.4557,
+[
+"Ciudad",
+"Town"
+]
 ],
 [
 "Entorno de Parroquia La Candelaria",
@@ -104,7 +150,11 @@
 "Q",
 "N",
 -71.6635,
--33.3602
+-33.3602,
+[
+"Casas tradicionales",
+"Traditional houses"
+]
 ],
 [
 "Estación Costera de Investigaciones Marinas (ECIM)",
@@ -112,7 +162,11 @@
 "Q",
 "R",
 -71.6339,
--33.5017
+-33.5017,
+[
+"Centro científico",
+"Research center"
+]
 ],
 [
 "Estación de Ferrocarriles de Cartagena",
@@ -120,7 +174,11 @@
 "Q",
 "N",
 -71.6125,
--33.5522
+-33.5522,
+[
+"Sitio histórico, monumento histórico",
+"Historic site, historic monument"
+]
 ],
 [
 "Grúa 82",
@@ -128,7 +186,11 @@
 "Q",
 "N",
 -71.6135,
--33.5875
+-33.5875,
+[
+"Obra de ingeniería, monumento histórico",
+"Engineering work, historic monument"
+]
 ],
 [
 "Iglesia de La Candelaria",
@@ -136,7 +198,11 @@
 "Q",
 "N",
 -71.6629,
--33.3597
+-33.3597,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Islote o Peñón de Peñablanca",
@@ -144,7 +210,11 @@
 "S",
 "R",
 -71.6947,
--33.3648
+-33.3648,
+[
+"Observación de flora y fauna",
+"Wildlife watching"
+]
 ],
 [
 "Islote Pájaros Niños",
@@ -152,7 +222,11 @@
 "S",
 "R",
 -71.6876,
--33.36
+-33.36,
+[
+"Observación de flora y fauna",
+"Wildlife watching"
+]
 ],
 [
 "Llo-Lleo",
@@ -160,7 +234,11 @@
 "Q",
 "N",
 -71.6103,
--33.6126
+-33.6126,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
 ],
 [
 "Lo Gallardo y San Juan",
@@ -168,7 +246,11 @@
 "Q",
 "R",
 -71.5981,
--33.6301
+-33.6301,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
 ],
 [
 "Malvilla",
@@ -176,7 +258,11 @@
 "Q",
 "R",
 -71.5276,
--33.5873
+-33.5873,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
 ],
 [
 "Mirador Punta del Lacho",
@@ -184,7 +270,11 @@
 "S",
 "N",
 -71.6349,
--33.5016
+-33.5016,
+[
+"Observación de flora y fauna",
+"Wildlife watching"
+]
 ],
 [
 "Museo de Historia Natural e Histórico de San Antonio",
@@ -192,7 +282,11 @@
 "Q",
 "R",
 -71.6146,
--33.602
+-33.602,
+[
+"Museo",
+"Museum"
+]
 ],
 [
 "Playa Chépica",
@@ -200,7 +294,11 @@
 "S",
 "R",
 -71.6571,
--33.4628
+-33.4628,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa de Mirasol",
@@ -208,7 +306,11 @@
 "S",
 "N",
 -71.6507,
--33.3258
+-33.3258,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa de Tunquén",
@@ -216,7 +318,11 @@
 "S",
 "N",
 -71.6571,
--33.2837
+-33.2837,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa El Caleuche",
@@ -224,7 +330,11 @@
 "S",
 "N",
 -71.6617,
--33.4596
+-33.4596,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa El Canelillo",
@@ -232,7 +342,11 @@
 "S",
 "N",
 -71.687,
--33.3663
+-33.3663,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa El Canelo",
@@ -240,7 +354,11 @@
 "S",
 "N",
 -71.6887,
--33.3677
+-33.3677,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa El Pejerrey",
@@ -248,7 +366,11 @@
 "S",
 "N",
 -71.6693,
--33.3604
+-33.3604,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa La Castilla",
@@ -256,7 +378,11 @@
 "S",
 "R",
 -71.6753,
--33.4518
+-33.4518,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Larga de Santo Domingo",
@@ -264,7 +390,11 @@
 "S",
 "N",
 -71.6352,
--33.6426
+-33.6426,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Las Cadenas de Algarrobo",
@@ -272,7 +402,11 @@
 "S",
 "R",
 -71.6651,
--33.3603
+-33.3603,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Los Muermos",
@@ -280,7 +414,11 @@
 "S",
 "R",
 -71.6503,
--33.4703
+-33.4703,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa San Carlos",
@@ -288,7 +426,11 @@
 "S",
 "R",
 -71.6088,
--33.5179
+-33.5179,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playas Blancas",
@@ -296,7 +438,11 @@
 "S",
 "N",
 -71.6168,
--33.5058
+-33.5058,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Puerto San Antonio",
@@ -304,7 +450,11 @@
 "Q",
 "N",
 -71.6155,
--33.5886
+-33.5886,
+[
+"Obra de ingeniería",
+"Engineering work"
+]
 ],
 [
 "Punta de Tralca",
@@ -312,7 +462,11 @@
 "S",
 "N",
 -71.7015,
--33.4254
+-33.4254,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Rada El Algarrobo",
@@ -320,7 +474,11 @@
 "S",
 "R",
 -71.6504,
--33.3301
+-33.3301,
+[
+"Bahía o caleta",
+"Bay or cove"
+]
 ],
 [
 "Reserva Nacional El Yali",
@@ -328,7 +486,11 @@
 "S",
 "N",
 -71.6948,
--33.7579
+-33.7579,
+[
+"Área protegida del Estado",
+"State protected area"
+]
 ],
 [
 "Sector costero de Isla Negra",
@@ -336,7 +498,11 @@
 "S",
 "I",
 -71.6829,
--33.4412
+-33.4412,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Casino del Pacífico",
@@ -344,7 +510,11 @@
 "Q",
 "I",
 -71.6148,
--33.5811
+-33.5811,
+[
+"Casino",
+"Casino"
+]
 ],
 [
 "Humedal de Tunquén",
@@ -352,7 +522,11 @@
 "S",
 "R",
 -71.6575,
--33.2772
+-33.2772,
+[
+"Humedal",
+"Wetland"
+]
 ],
 [
 "Humedal Río Maipo",
@@ -360,7 +534,11 @@
 "S",
 "L",
 -71.6266,
--33.6215
+-33.6215,
+[
+"Humedal",
+"Wetland"
+]
 ],
 [
 "Viña Ventisquero, viñedo Las Terrazas",
@@ -368,7 +546,11 @@
 "Q",
 "N",
 -71.45,
--33.613
+-33.613,
+[
+"Viña",
+"Winery"
+]
 ],
 [
 "Barrio Bellavista",
@@ -376,7 +558,11 @@
 "Q",
 "N",
 -70.635,
--33.4342
+-33.4342,
+[
+"Barrio con vida nocturna",
+"Nightlife district"
+]
 ],
 [
 "Barrio Patronato",
@@ -384,7 +570,11 @@
 "Q",
 "R",
 -70.6476,
--33.4314
+-33.4314,
+[
+"Barrio comercial",
+"Shopping district"
+]
 ],
 [
 "Barrio Providencia",
@@ -392,7 +582,11 @@
 "Q",
 "R",
 -70.611,
--33.4238
+-33.4238,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Barrio Santa Lucía, Mulato Gil de Castro y Parque Forestal",
@@ -400,7 +594,11 @@
 "Q",
 "N",
 -70.6409,
--33.4376
+-33.4376,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Barrio Suecia",
@@ -408,7 +606,11 @@
 "Q",
 "R",
 -70.6081,
--33.4207
+-33.4207,
+[
+"Barrio con vida nocturna",
+"Nightlife district"
+]
 ],
 [
 "Borde Río",
@@ -416,7 +618,11 @@
 "Q",
 "N",
 -70.5796,
--33.3817
+-33.3817,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Calle Viña del Mar",
@@ -424,7 +630,11 @@
 "Q",
 "R",
 -70.6335,
--33.4405
+-33.4405,
+[
+"Arquitectura",
+"Architecture"
+]
 ],
 [
 "Casa de Pablo Neruda La Chascona",
@@ -432,7 +642,11 @@
 "Q",
 "I",
 -70.6344,
--33.4313
+-33.4313,
+[
+"Museo, monumento histórico",
+"Museum, historic monument"
+]
 ],
 [
 "Casa de Santo Domingo 627",
@@ -440,7 +654,11 @@
 "Q",
 "L",
 -70.6464,
--33.4357
+-33.4357,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Casa del Pilar de Esquina",
@@ -448,7 +666,11 @@
 "Q",
 "L",
 -70.6474,
--33.4312
+-33.4312,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Casa Lo Contador",
@@ -456,7 +678,11 @@
 "Q",
 "L",
 -70.618,
--33.4198
+-33.4198,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Casas del Fundo San Miguel",
@@ -464,7 +690,11 @@
 "Q",
 "N",
 -70.9761,
--33.6774
+-33.6774,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Centro Arte Alameda",
@@ -472,7 +702,11 @@
 "Q",
 "R",
 -70.6372,
--33.4377
+-33.4377,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Centro Cultural Montecarmelo",
@@ -480,7 +714,11 @@
 "Q",
 "L",
 -70.6282,
--33.4306
+-33.4306,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Edificio Sede del Colegio de Enfermeras de Chile",
@@ -488,7 +726,11 @@
 "Q",
 "L",
 -70.6459,
--33.4363
+-33.4363,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "El Arrayán",
@@ -496,7 +738,11 @@
 "S",
 "L",
 -70.4728,
--33.3618
+-33.3618,
+[
+"Observación de flora y fauna",
+"Wildlife watching"
+]
 ],
 [
 "Embajada de la República Argentina",
@@ -504,7 +750,11 @@
 "Q",
 "N",
 -70.635,
--33.4385
+-33.4385,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Estación Mapocho",
@@ -512,7 +762,11 @@
 "Q",
 "N",
 -70.6536,
--33.4323
+-33.4323,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia de El Monte",
@@ -520,7 +774,11 @@
 "Q",
 "N",
 -70.986,
--33.6825
+-33.6825,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia de la Veracruz",
@@ -528,7 +786,11 @@
 "Q",
 "N",
 -70.6412,
--33.4387
+-33.4387,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia de San Pedro",
@@ -536,7 +798,11 @@
 "Q",
 "N",
 -70.6475,
--33.4353
+-33.4353,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia de Santo Domingo",
@@ -544,7 +810,11 @@
 "Q",
 "N",
 -70.6503,
--33.4356
+-33.4356,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia Epifanía del Señor",
@@ -552,7 +822,11 @@
 "Q",
 "L",
 -70.6293,
--33.4318
+-33.4318,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia Santa Filomena",
@@ -560,7 +834,11 @@
 "Q",
 "N",
 -70.6435,
--33.4298
+-33.4298,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia y Convento Buen Pastor",
@@ -568,7 +846,11 @@
 "Q",
 "L",
 -70.6603,
--33.4265
+-33.4265,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Iglesia y Convento de la Recoleta Franciscana",
@@ -576,7 +858,11 @@
 "Q",
 "N",
 -70.6478,
--33.4308
+-33.4308,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Monasterio del Carmen Bajo de San Rafael",
@@ -584,7 +870,11 @@
 "Q",
 "L",
 -70.6533,
--33.4293
+-33.4293,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Antiguo Edificio del Instituto de Higiene",
@@ -592,7 +882,11 @@
 "Q",
 "L",
 -70.6535,
--33.4312
+-33.4312,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "La Piojera",
@@ -600,7 +894,11 @@
 "Q",
 "R",
 -70.6522,
--33.4335
+-33.4335,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Mercado Central de Santiago",
@@ -608,7 +906,11 @@
 "Q",
 "N",
 -70.651,
--33.4337
+-33.4337,
+[
+"Mercado tradicional, monumento histórico",
+"Traditional market, historic monument"
+]
 ],
 [
 "Multiespacio Ladrón de Bicicletas",
@@ -616,7 +918,11 @@
 "Q",
 "R",
 -70.6352,
--33.4348
+-33.4348,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Municipalidad de Santiago",
@@ -624,7 +930,11 @@
 "Q",
 "N",
 -70.65,
--33.4371
+-33.4371,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Mural de Pedro Lira",
@@ -632,7 +942,11 @@
 "Q",
 "L",
 -70.6061,
--33.4203
+-33.4203,
+[
+"Mural, monumento histórico",
+"Mural, historic monument"
+]
 ],
 [
 "Museo Arqueológico de Santiago",
@@ -640,7 +954,11 @@
 "Q",
 "R",
 -70.641,
--33.4383
+-33.4383,
+[
+"Museo",
+"Museum"
+]
 ],
 [
 "Museo de Artes Visuales",
@@ -648,7 +966,11 @@
 "Q",
 "R",
 -70.641,
--33.4377
+-33.4377,
+[
+"Museo",
+"Museum"
+]
 ],
 [
 "Museo Fray Andresito",
@@ -656,7 +978,11 @@
 "Q",
 "L",
 -70.6477,
--33.4308
+-33.4308,
+[
+"Museo",
+"Museum"
+]
 ],
 [
 "Museo Nacional de Bellas Artes",
@@ -664,7 +990,11 @@
 "Q",
 "N",
 -70.6433,
--33.4354
+-33.4354,
+[
+"Museo, monumento histórico",
+"Museum, historic monument"
+]
 ],
 [
 "Palacio Bruna",
@@ -672,7 +1002,11 @@
 "Q",
 "N",
 -70.6392,
--33.437
+-33.437,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Palacio Schacht",
@@ -680,7 +1014,11 @@
 "Q",
 "L",
 -70.6121,
--33.4248
+-33.4248,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Parque Balmaceda",
@@ -688,7 +1026,11 @@
 "S",
 "L",
 -70.6285,
--33.4344
+-33.4344,
+[
+"Parque",
+"Park"
+]
 ],
 [
 "Parque Bustamante",
@@ -696,7 +1038,11 @@
 "S",
 "L",
 -70.6322,
--33.4402
+-33.4402,
+[
+"Parque",
+"Park"
+]
 ],
 [
 "Parque de las Esculturas",
@@ -704,7 +1050,11 @@
 "S",
 "R",
 -70.6182,
--33.422
+-33.422,
+[
+"Esculturas",
+"Sculptures"
+]
 ],
 [
 "Parque Forestal",
@@ -712,7 +1062,11 @@
 "S",
 "R",
 -70.6458,
--33.4342
+-33.4342,
+[
+"Parque",
+"Park"
+]
 ],
 [
 "Pasajes del Barrio Yungay",
@@ -720,7 +1074,11 @@
 "Q",
 "L",
 -70.6746,
--33.4291
+-33.4291,
+[
+"Arquitectura",
+"Architecture"
+]
 ],
 [
 "Plaza Mulato Gil de Castro",
@@ -728,7 +1086,11 @@
 "Q",
 "N",
 -70.6409,
--33.4376
+-33.4376,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Posada del Corregidor",
@@ -736,7 +1098,11 @@
 "Q",
 "N",
 -70.648,
--33.4347
+-33.4347,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Sede del Colegio de Arquitectos de Chile",
@@ -744,7 +1110,11 @@
 "Q",
 "N",
 -70.6368,
--33.4376
+-33.4376,
+[
+"Arquitectura, monumento histórico",
+"Architecture, historic monument"
+]
 ],
 [
 "Café Concert El Cachafaz",
@@ -752,7 +1122,11 @@
 "Q",
 "R",
 -70.6336,
--33.4344
+-33.4344,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro del Puente",
@@ -760,7 +1134,11 @@
 "Q",
 "N",
 -70.634,
--33.4345
+-33.4345,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro Ictus",
@@ -768,7 +1146,11 @@
 "Q",
 "N",
 -70.6419,
--33.4374
+-33.4374,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro La Memoria",
@@ -776,7 +1158,11 @@
 "Q",
 "N",
 -70.633,
--33.4342
+-33.4342,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro Lastarria 90",
@@ -784,7 +1170,11 @@
 "Q",
 "N",
 -70.6416,
--33.439
+-33.439,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro Mori Bellavista",
@@ -792,7 +1182,11 @@
 "Q",
 "N",
 -70.6346,
--33.4346
+-33.4346,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Teatro San Ginés",
@@ -800,7 +1194,11 @@
 "Q",
 "N",
 -70.6325,
--33.4341
+-33.4341,
+[
+"Lugar de esparcimiento",
+"Leisure venue"
+]
 ],
 [
 "Viña Doña Javiera",
@@ -808,7 +1206,11 @@
 "Q",
 "I",
 -70.9698,
--33.6739
+-33.6739,
+[
+"Viña",
+"Winery"
+]
 ],
 [
 "Sky Costanera",
@@ -816,7 +1218,11 @@
 "Q",
 "I",
 -70.6068,
--33.4169
+-33.4169,
+[
+"Obra de ingeniería",
+"Engineering work"
+]
 ],
 [
 "Parque Bicentenario Vitacura",
@@ -824,7 +1230,11 @@
 "S",
 "R",
 -70.6022,
--33.3974
+-33.3974,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Barrio Lastarria",
@@ -832,7 +1242,11 @@
 "Q",
 "I",
 -70.6411,
--33.4382
+-33.4382,
+[
+"Espacio urbano",
+"Urban space"
+]
 ],
 [
 "Caleta Matanzas",
@@ -840,7 +1254,11 @@
 "S",
 "N",
 -71.8794,
--33.9626
+-33.9626,
+[
+"Bahía o caleta",
+"Bay or cove"
+]
 ],
 [
 "Estuario Río Rapel",
@@ -848,7 +1266,11 @@
 "S",
 "N",
 -71.8333,
--33.9099
+-33.9099,
+[
+"Río o estero",
+"River or creek"
+]
 ],
 [
 "Islote de Pupuya",
@@ -856,7 +1278,11 @@
 "S",
 "R",
 -71.8947,
--33.9729
+-33.9729,
+[
+"Isla",
+"Island"
+]
 ],
 [
 "Laguna El Culenar",
@@ -864,7 +1290,11 @@
 "S",
 "L",
 -71.821,
--33.9136
+-33.9136,
+[
+"Observación de flora y fauna",
+"Wildlife watching"
+]
 ],
 [
 "Playa La Boca",
@@ -872,7 +1302,11 @@
 "S",
 "R",
 -71.849,
--33.9265
+-33.9265,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Las Brisas",
@@ -880,7 +1314,11 @@
 "S",
 "R",
 -71.8494,
--33.9384
+-33.9384,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Las Vegas de Pupuya",
@@ -888,7 +1326,11 @@
 "S",
 "R",
 -71.882,
--33.972
+-33.972,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Playa Matanzas",
@@ -896,7 +1338,11 @@
 "S",
 "N",
 -71.8837,
--33.9674
+-33.9674,
+[
+"Playa o balneario",
+"Beach or resort"
+]
 ],
 [
 "Bosque de Calabacillo",
@@ -904,7 +1350,11 @@
 "S",
 "N",
 -71.8605,
--33.9436
+-33.9436,
+[
+"Área marina protegida",
+"Marine protected area"
+]
 ],
 [
 "Playa Puertecillo",
@@ -912,7 +1362,211 @@
 "S",
 "R",
 -71.9412,
--34.0656
+-34.0656,
+[
+"Playa o balneario",
+"Beach or resort"
+]
+],
+[
+"Quintay",
+"Casablanca",
+"Q",
+"R",
+-71.697,
+-33.196,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
+],
+[
+"Tunquén",
+"Casablanca",
+"Q",
+"L",
+-71.665,
+-33.271,
+[
+"Pueblo tradicional",
+"Traditional village"
+]
+]
+],
+"version": "2020",
+"fuente": "https://lineasdebasepublicas.mma.gob.cl/datos_abiertos/dataset/atractivos-turisticos",
+"licencia": "CC0",
+"fiestas": [
+[
+[
+"Carnaval de San Antonio",
+"San Antonio Carnival"
+],
+"San Antonio",
+[
+"Enero y febrero",
+"January and February"
+],
+[
+"Uno de los principales encuentros culturales del litoral central.",
+"One of the main cultural gatherings on the central coast."
+],
+[
+-71.614,
+-33.607
+]
+],
+[
+[
+"Fiesta del Cochayuyo",
+"Cochayuyo Seaweed Festival"
+],
+"Navidad",
+[
+"Febrero",
+"February"
+],
+[
+"En Puertecillo, con comidas a base de esta alga, que la gente de la costa recolecta.",
+"In Puertecillo, with dishes made from this seaweed, gathered by coastal communities."
+],
+[
+-71.941,
+-34.068
+]
+],
+[
+[
+"Semana de la Frutilla",
+"Strawberry Week"
+],
+"San Pedro",
+[
+"Febrero",
+"February"
+],
+[
+"Aniversario de una comuna agrícola.",
+"Anniversary of a farming municipality."
+],
+[
+-71.456,
+-33.894
+]
+],
+[
+[
+"Fiesta del Vino y del Queso de Malloco",
+"Malloco Wine and Cheese Festival"
+],
+"Peñaflor",
+[
+"Abril",
+"April"
+],
+[
+"Reúne a productores y artesanos.",
+"Brings together producers and artisans."
+],
+[
+-70.855,
+-33.607
+]
+],
+[
+[
+"Fiesta de San Pedro en Algarrobo",
+"Feast of Saint Peter in Algarrobo"
+],
+"Algarrobo",
+[
+"Junio",
+"June"
+],
+[
+"Procesión del patrono de los pescadores.",
+"Procession of the patron saint of fishers."
+],
+[
+-71.672,
+-33.363
+]
+],
+[
+[
+"Fiesta de San Pedro de La Boca",
+"Feast of Saint Peter of La Boca"
+],
+"Navidad",
+[
+"29 de junio",
+"29 June"
+],
+[
+"Los pescadores rinden homenaje a su patrono.",
+"Fishers honor their patron saint."
+],
+[
+-71.849,
+-33.938
+]
+],
+[
+[
+"Feria Costumbrista de Padre Hurtado",
+"Padre Hurtado Traditional Fair"
+],
+"Padre Hurtado",
+[
+"Octubre",
+"October"
+],
+[
+"Más de 130 expositores de artesanía y productos agrícolas.",
+"More than 130 stands of crafts and farm products."
+],
+[
+-70.814,
+-33.568
+]
+],
+[
+[
+"Waterman Matanzas",
+"Waterman Matanzas"
+],
+"Navidad",
+[
+"Octubre",
+"October"
+],
+[
+"Competencia de deportes de agua.",
+"Water sports competition."
+],
+[
+-71.872,
+-33.955
+]
+],
+[
+[
+"Fiesta del Piure",
+"Piure Festival"
+],
+"Navidad",
+[
+"Sin mes en el registro",
+"No month on record"
+],
+[
+"La extracción de este marisco viene de tiempos de la Colonia.",
+"Harvesting this shellfish dates back to colonial times."
+],
+[
+-71.849,
+-33.937
+]
 ]
 ]
 }
