@@ -4,7 +4,7 @@ Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): d
 
 **Ver el mapa:** https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
-Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98). No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
+Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98) y el Dr. Humberto Rivas Ortega. No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
 
 ## Qué muestra
 
@@ -114,11 +114,11 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 
 ## Derechos
 
-© 2026 The Hidden Chile SpA. Creado por José Miguel Aránguiz Cádiz. El diseño, los textos, la clasificación de comunas y el código propios se publican bajo [GPL-3.0 o posterior](LICENSE), con los [términos adicionales de atribución](NOTICE.md). Los datos de terceros conservan las condiciones de su fuente.
+© 2026 The Hidden Chile SpA. Creado por José Miguel Aránguiz Cádiz y el Dr. Humberto Rivas Ortega. El diseño, los textos, la clasificación de comunas y el código propios se publican bajo [GPL-3.0 o posterior](LICENSE), con los [términos adicionales de atribución](NOTICE.md). Los datos de terceros conservan las condiciones de su fuente.
 
 ## Cómo citar
 
-The Hidden Chile SpA, & Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [mapa interactivo y datos]. https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
+The Hidden Chile SpA, Aránguiz Cádiz, J. M., & Rivas Ortega, H. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [mapa interactivo y datos]. https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
 ## Seguridad
 

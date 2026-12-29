@@ -3,7 +3,7 @@
  "version": "1.0.0",
  "upload_type": "software",
  "description": "<p>Mapa interactivo y datos recopilados sobre el derrame de la mina Los Bronces (Chile, 2026), desde los Andes hasta el Pacífico. Incluye mediciones de manganeso, cobre y cadmio, vínculo de 61 comunas con el agua, vacíos de información, áreas protegidas, ecosistemas y turismo, con la fuente de cada dato. Los datos congelados están en la carpeta <code>paquete</code>. Es una recopilación independiente: no es una fuente oficial y aún no tiene revisión externa.</p>",
- "creators": [{"name": "The Hidden Chile SpA"}, {"name": "Aránguiz Cádiz, José Miguel", "affiliation": "The Hidden Chile SpA"}],
+ "creators": [{"name": "The Hidden Chile SpA"}, {"name": "Aránguiz Cádiz, José Miguel", "affiliation": "The Hidden Chile SpA"}, {"name": "Rivas Ortega, Humberto"}],
  "license": "GPL-3.0-or-later",
  "language": "spa",
  "keywords": ["Mapocho", "Maipo", "Los Bronces", "calidad del agua", "manganeso", "cobre", "ciencia ciudadana", "Chile"],

@@ -2,7 +2,7 @@
 
 Datos congelados al 2026-12-28. El mapa en línea sigue cambiando; esta carpeta, no. Cada versión nueva lleva otro número.
 
-**Cómo citar:** The Hidden Chile SpA, & Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [conjunto de datos]. https://github.com/TheHiddenChile/Proyectos/tree/main/mapocho-al-mar
+**Cómo citar:** The Hidden Chile SpA, Aránguiz Cádiz, J. M., & Rivas Ortega, H. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [conjunto de datos]. https://github.com/TheHiddenChile/Proyectos/tree/main/mapocho-al-mar
 
 Cita además la fuente original de cada dato, que está en la columna `fuente` o `enlace`.
 

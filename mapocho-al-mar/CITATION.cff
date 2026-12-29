@@ -7,6 +7,8 @@ authors:
   - family-names: "Aránguiz Cádiz"
     given-names: "José Miguel"
     affiliation: "The Hidden Chile SpA"
+  - family-names: "Rivas Ortega"
+    given-names: "Humberto"
 url: "https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/"
 repository-code: "https://github.com/TheHiddenChile/Proyectos/tree/main/mapocho-al-mar"
 version: 1.0.0
