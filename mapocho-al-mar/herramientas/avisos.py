@@ -9,7 +9,7 @@ C=json.loads((R/'cambios.json').read_text('utf8'))['cambios'];N=[o['n'] for o in
 def feed(tit,url,yo,L):
     L=sorted(L,key=lambda c:c['fecha'],reverse=True)[:40];f=(L[0]['fecha'] if L else '2026-12-27')+'T15:00:00-03:00'
     e=''.join(f"<entry><title>{escape(c['titulo'][0])}</title><id>{W}#cambio-{c['id']}</id><updated>{c['fecha']}T15:00:00-03:00</updated><link href=\"{url}\"/><summary>{escape(c['texto'][0])}</summary></entry>\n" for c in L)
-    return f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es"><title>{escape(tit)}</title><id>{yo}</id><updated>{f}</updated><link href="{url}"/><link rel="self" href="{yo}"/><author><name>José Miguel Aránguiz Cádiz</name></author>\n{e}</feed>\n'
+    return f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es"><title>{escape(tit)}</title><id>{yo}</id><updated>{f}</updated><link href="{url}"/><link rel="self" href="{yo}"/><author><name>The Hidden Chile SpA</name></author>\n{e}</feed>\n'
 (R/'avisos').mkdir(exist_ok=True)
 (R/'avisos.xml').write_text(feed('Mapocho al Mar: todos los cambios',W,W+'avisos.xml',C),'utf8')
 for n in N:

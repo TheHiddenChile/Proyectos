@@ -25,12 +25,12 @@ tabla('areas_protegidas','Áreas protegidas y parques, según su relación con e
 tabla('ecosistemas','Siete ecosistemas. Los plazos son posibilidades según otros casos, no un pronóstico.',C('ecosistema|Nombre','evidencia|1 fuera de norma, 2 pocas mediciones, 3 primeros análisis bajos, 4 solo simulación','medido|Qué se midió','semanas|Qué podría pasar','anos|Qué podría pasar','decadas|Qué podría pasar','fuentes|Enlaces separados por espacio'),[[e['nombre'][0],e['clase'],e['texto'][0],*[p[0] for p in e['plazos']],' '.join(f[0] for f in e['fuentes'])] for e in ec['eco']])
 tabla('turismo','Atractivos de Sernatur cerca del río y la costa, versión 2020. No indica si hoy están abiertos.',C('atractivo|Nombre','comuna|Nombre','grupo|naturaleza o cultura','jerarquia|I internacional, N nacional, R regional, L local','longitud|WGS84','latitud|WGS84'),[[n,c,'naturaleza' if k=='S' else 'cultura',j,x,y] for n,c,k,j,x,y in tu['atractivos']])
 filas=lambda n:sum(1 for _ in csv.reader(open(O/f'{n}.csv',encoding='utf8')))-1
-json.dump({'name':'mapocho-al-mar','title':'Mapocho al Mar: datos','version':V,'created':d['corte'],'licenses':[{'name':'GPL-3.0-or-later'}],'contributors':[{'title':'The Hidden Chile SpA','role':'publisher'},{'title':'José Miguel Aránguiz Cádiz','role':'author','organization':'The Hidden Chile SpA'},{'title':'Humberto Rivas Ortega','role':'author'}],'resources':[{'name':n,'path':f'{n}.csv','description':D,'encoding':'utf-8','schema':{'fields':[{'name':a,'description':b} for a,b in c]}} for n,(D,c) in T.items()]},open(O/'datapackage.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+json.dump({'name':'mapocho-al-mar','title':'Mapocho al Mar: datos','version':V,'created':d['corte'],'licenses':[{'name':'GPL-3.0-or-later'}],'contributors':[{'title':'The Hidden Chile SpA','role':'publisher'},{'title':'José Miguel Aránguiz Cádiz','role':'author','organization':'The Hidden Chile SpA'}],'resources':[{'name':n,'path':f'{n}.csv','description':D,'encoding':'utf-8','schema':{'fields':[{'name':a,'description':b} for a,b in c]}} for n,(D,c) in T.items()]},open(O/'datapackage.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 (O/'LEEME.md').write_text(f"""# Mapocho al Mar: datos, versión {V}
 
 Datos congelados al {d['corte']}. El mapa en línea sigue cambiando; esta carpeta, no. Cada versión nueva lleva otro número.
 
-**Cómo citar:** The Hidden Chile SpA, Aránguiz Cádiz, J. M., & Rivas Ortega, H. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión {V}) [conjunto de datos]. The Hidden Chile SpA. https://github.com/TheHiddenChile/Proyectos/tree/main/mapocho-al-mar
+**Cómo citar:** The Hidden Chile SpA, & Aránguiz Cádiz, J. M. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión {V}) [conjunto de datos]. https://github.com/TheHiddenChile/Proyectos/tree/main/mapocho-al-mar
 
 Cita además la fuente original de cada dato, que está en la columna `fuente` o `enlace`.
 

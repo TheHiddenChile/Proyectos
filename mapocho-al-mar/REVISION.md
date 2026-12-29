@@ -1,6 +1,6 @@
 # Pauta de revisión externa
 
-**Estado: pendiente.** Mapocho al Mar es un aporte de The Hidden Chile SpA, creado por José Miguel Aránguiz Cádiz y el Dr. Humberto Rivas Ortega con datos públicos. Ningún especialista externo lo ha revisado todavía.
+**Estado: pendiente.** Mapocho al Mar es un aporte de The Hidden Chile SpA, creado por José Miguel Aránguiz Cádiz con datos públicos. Ningún especialista externo lo ha revisado todavía.
 
 ## Qué conviene comprobar
 

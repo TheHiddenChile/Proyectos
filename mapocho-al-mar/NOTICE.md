@@ -2,7 +2,7 @@
 
 © 2026 The Hidden Chile SpA
 
-Creado por José Miguel Aránguiz Cádiz (https://github.com/Tetera98) y el Dr. Humberto Rivas Ortega.
+Creado por José Miguel Aránguiz Cádiz (https://github.com/Tetera98).
 
 Este programa es software libre: puedes redistribuirlo y modificarlo bajo la Licencia Pública General de GNU, versión 3 o posterior. Se entrega sin garantía. Ver [LICENSE](LICENSE).
 
@@ -10,9 +10,13 @@ Este programa es software libre: puedes redistribuirlo y modificarlo bajo la Lic
 
 Se aplican solo al material propio de The Hidden Chile SpA, no al de terceros:
 
-1. **Atribución, 7(b).** Toda copia o versión derivada debe conservar este aviso y la autoría visible en la interfaz: "Basado en Mapocho al Mar, de The Hidden Chile SpA, José Miguel Aránguiz Cádiz y Dr. Humberto Rivas Ortega", con enlace al original.
+1. **Atribución, 7(b).** Toda copia o versión derivada debe conservar este aviso y la autoría visible en la interfaz: "Basado en Mapocho al Mar, de The Hidden Chile SpA y José Miguel Aránguiz Cádiz", con enlace al original.
 2. **Origen, 7(c).** Las versiones modificadas deben indicar claramente que lo son. No pueden presentarse como el original.
-3. **Uso del nombre, 7(d).** No se autoriza usar los nombres de los autores para publicidad ni para respaldar productos, servicios o mensajes.
+3. **Uso del nombre, 7(d).** No se autoriza usar los nombres de The Hidden Chile o del autor para publicidad ni para respaldar productos, servicios o mensajes.
+
+## Nombre y logo
+
+El nombre "The Hidden Chile" y su logo (`logo_thc.png`, también en `portada.png` y en el ícono de la página) son de The Hidden Chile SpA y no se entregan bajo la GPL. Quien publique una versión modificada debe quitarlos o reemplazarlos, salvo para dar el crédito que pide el punto 1.
 
 ## Material de terceros
 
