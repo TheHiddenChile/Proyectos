@@ -10,9 +10,17 @@
  ],
  "contributors": [
   {
+   "title": "The Hidden Chile SpA",
+   "role": "publisher"
+  },
+  {
    "title": "José Miguel Aránguiz Cádiz",
    "role": "author",
    "organization": "The Hidden Chile SpA"
+  },
+  {
+   "title": "Humberto Rivas Ortega",
+   "role": "author"
   }
  ],
  "resources": [

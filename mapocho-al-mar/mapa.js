@@ -1,4 +1,4 @@
-/* Mapocho al Mar. © 2026 José Miguel Aránguiz Cádiz. SPDX-License-Identifier: GPL-3.0-or-later. Ver NOTICE.md */
+/* Mapocho al Mar. © 2026 The Hidden Chile SpA. SPDX-License-Identifier: GPL-3.0-or-later. Ver NOTICE.md */
 'use strict';
 /* Panel 3D: globo, Chile, cuenca y mar. Textos en textos.js; mediciones y hechos en datos.json; vacíos en vacios.json; mapa en region.json, relieve.json, entorno.json y mundo.json. */
 {
