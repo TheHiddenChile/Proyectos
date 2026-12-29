@@ -13,6 +13,8 @@
 | Mar después del 23 de diciembre | Escenario propio con la deriva media del mes anterior. ¿Es razonable mostrarlo o conviene quitarlo? | `herramientas/mar.py` |
 | Comunas | ¿Es correcta la separación entre vínculo directo, indirecto, por vigilar y medida regional? | `region.json`, campo `c` |
 | Áreas protegidas | ¿Falta alguna? ¿Es correcta su relación con el agua? | `areas.json` |
+| Dónde medir primero | ¿Son razonables los cuatro criterios, su escala de 0 a 3 y que pesen lo mismo? | `mapa.js`, función `prioridad` |
+| Caudal y metal | ¿Es válido comparar cada día con el 24 de noviembre, con una muestra diaria y el caudal medio? | `extras.js`, función `caudal` |
 | Ecosistemas | ¿Es correcta la franja de impacto, la clasificación por evidencia y lo que podría pasar en semanas, años y décadas? ¿Son comparables los casos de otros países? | `ecos.json` |
 | Especies y cadena alimentaria | ¿Es correcta la selección, la categoría de cada especie y las relaciones de dieta del esquema? ¿Falta alguna endémica importante? | `especies.json`, `textos.js` (`CAD`) |
 | Aguas subterráneas | ¿Es correcta la franja de infiltración y lo que se dice de plazos y pozos? | `textos.js` (`ECX`) |

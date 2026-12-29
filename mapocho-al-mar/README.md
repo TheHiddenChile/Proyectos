@@ -4,7 +4,7 @@ Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): d
 
 **Ver el mapa:** https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
-Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://github.com/Tetera98) y el Dr. Humberto Rivas Ortega. No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
+Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://www.linkedin.com/in/jos%C3%A9-ar%C3%A1nguiz/) y el [Dr. Humberto Rivas Ortega](https://www.linkedin.com/in/humberto-rivas-ortega-00b70834/). No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
 
 ## Qué muestra
 
@@ -45,6 +45,8 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `terreno_m.jpg`, `globo_m.jpg` y `relieve_m.json`: versiones livianas para celular o ahorro de datos.
 - `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
 - `areas.json`: áreas protegidas y parques según su relación con el agua. `A` en el recorrido, `B` conectada con la desembocadura, `C` la simulación marina pasa a menos de 4 km, `U` parque urbano con cierres, `D` vecina sin contacto conocido.
+- `resultados.json`: análisis tomados, anunciados u ordenados que aún no se publican, con su fecha esperada.
+- `caudal.json`: caudal medio diario del Mapocho en Los Almendros.
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
 - `especies.json`: especies destacadas, con categoría de conservación, si viven solo en Chile, dónde se registraron y su fuente.
 - `ecos.json`: siete ecosistemas y las aguas subterráneas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
@@ -106,7 +108,8 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 - Ríos: © colaboradores de OpenStreetMap, [ODbL](https://www.openstreetmap.org/copyright).
 - Relieve y ríos menores: [mapochoverde-web](https://github.com/vaiciant/mapochoverde-web) y [visor-cuenca-maipo](https://github.com/fmirandaa68/visor-cuenca-maipo), a partir de Terrain Tiles (Mapzen, AWS); el resto, UIT-R P.1511.
 - Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
-- Contornos de áreas protegidas: © colaboradores de OpenStreetMap, ODbL.
+- Contornos de áreas protegidas y humedales urbanos: SIMBIO, Ministerio del Medio Ambiente, consultado el 29-12-2026 (`herramientas/limites.py`). Los dos parques urbanos: © colaboradores de OpenStreetMap, ODbL.
+- Caudal en Los Almendros: Dirección General de Aguas, provisorio; recopilado por Minería Transparente y [Guillermo A. Olivares](https://github.com/gaolivaresm/mapocho-2026), CC BY 4.0.
 - Turismo: [atractivos turísticos de Sernatur](https://lineasdebasepublicas.mma.gob.cl/datos_abiertos/dataset/atractivos-turisticos), versión 2020.
 - Observaciones de especies: proyecto RIO MAPOCHO en [iNaturalist](https://www.inaturalist.org/projects/rio-mapocho-75c1d6d4-1005-4ac8-9744-7f05c49546d4). Solo se usan conteos.
 - Calidad del agua: [Laboratorio Ambiental de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/), [Reporte Mapocho](https://www.gob.cl/reportemapocho/), ACHIPIA, PUCV y UPLA. Parte de la recopilación por punto viene de mapocho_sim.

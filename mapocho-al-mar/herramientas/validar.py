@@ -77,6 +77,15 @@ zo=json.loads((R/'zonas.json').read_text('utf8'));noms={a['nombre'][0] for a in 
 for n in noms^set(zo): err.append(f'zonas.json y areas.json no calzan: {n}')
 for n,z in zo.items():
     if any(len(r)<4 or not all(-72.5<x<-69.5 and -34.5<y<-32.5 for x,y in r) for k in 'gz' for r in z[k]): err.append(f'zona {n}: contorno inválido o fuera de la región')
+rs=json.loads((R/'resultados.json').read_text('utf8'));dia(rs['corte'],'resultados')
+for i,c in enumerate(rs['resultados']):
+    if c['muestra']: dia(c['muestra'],f'resultado {i}')
+    if c['espera'] and not re.fullmatch(r'202[67]-\d\d-\d\d',c['espera']): err.append(f'resultado {i}: fecha esperada inválida')
+    if not c['fuente'].startswith('https://') or any(re.search(r'[<>{}]',x) or not 3<=len(x)<=160 for x in c['que']+c['quien']+(c['nota'] or [])): err.append(f'resultado {i}: texto o fuente inválida')
+ca=json.loads((R/'caudal.json').read_text('utf8'))
+for f,v in ca['caudal'].items():
+    dia(f,'caudal')
+    if not 0<v<500: err.append(f'caudal {f}: fuera de rango')
 tu=json.loads((R/'turismo.json').read_text('utf8'))
 if not tu['fuente'].startswith('https://lineasdebasepublicas.mma.gob.cl/'): err.append('turismo.json: fuente inesperada')
 for n,c,k,j,x,y,_ in tu['atractivos']:

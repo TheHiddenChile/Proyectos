@@ -1,0 +1,188 @@
+{
+ "corte": "2026-12-29",
+ "resultados": [
+  {
+   "quien": [
+    "Fundación Cosmos",
+    "Fundación Cosmos"
+   ],
+   "que": [
+    "Agua y sedimentos del Santuario Humedal Río Maipo",
+    "Water and sediment in the Humedal Río Maipo sanctuary"
+   ],
+   "muestra": "2026-12-23",
+   "espera": "2026-12-30",
+   "nota": [
+    "Estimó tenerlos en una semana.",
+    "It estimated one week."
+   ],
+   "p": [
+    -71.6262,
+    -33.622
+   ],
+   "fuente": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves/"
+  },
+  {
+   "quien": [
+    "Armada",
+    "Navy"
+   ],
+   "que": [
+    "Agua de la desembocadura del Maipo, segunda y tercera campaña",
+    "Water at the Maipo mouth, second and third rounds"
+   ],
+   "muestra": "2026-12-22",
+   "espera": "2026-12-31",
+   "nota": [
+    "Anunciados para fin de mes.",
+    "Announced for the end of the month."
+   ],
+   "p": [
+    -71.6292,
+    -33.6188
+   ],
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "quien": [
+    "Dirección General de Aguas",
+    "National water authority"
+   ],
+   "que": [
+    "Metales del Maipo en Cabimbao y la desembocadura",
+    "Metals in the Maipo at Cabimbao and the river mouth"
+   ],
+   "muestra": null,
+   "espera": "2027-01-03",
+   "nota": [
+    "Fuentes de Gobierno dijeron que saldrían esta semana.",
+    "Government sources said they would come out this week."
+   ],
+   "p": [
+    -71.536,
+    -33.7475
+   ],
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "quien": [
+    "Anglo American, por orden de la SMA",
+    "Anglo American, ordered by the regulator"
+   ],
+   "que": [
+    "Agua, sedimentos, bocatomas, suelos y pozos, hasta el mar",
+    "Water, sediment, intakes, soils and wells, down to the sea"
+   ],
+   "muestra": null,
+   "espera": "2027-01-04",
+   "nota": [
+    "Vence el primer informe.",
+    "First report due."
+   ],
+   "p": null,
+   "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+  },
+  {
+   "quien": [
+    "SECOS, UC, U. de Concepción y U. Católica del Maule",
+    "SECOS, UC, U. de Concepción and U. Católica del Maule"
+   ],
+   "que": [
+    "Metales en agua y sedimentos, cinco puntos del estuario del Maipo",
+    "Metals in water and sediment, five points in the Maipo estuary"
+   ],
+   "muestra": "2026-12-23",
+   "espera": "2027-01-04",
+   "nota": [
+    "El 28 de diciembre calculaban al menos una semana más.",
+    "On 28 December they expected at least one more week."
+   ],
+   "p": [
+    -71.6,
+    -33.6316
+   ],
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "quien": [
+    "Ministerio del Medio Ambiente",
+    "Environment Ministry"
+   ],
+   "que": [
+    "Agua, sedimentos y vida acuática en nueve estaciones, de la cordillera al mar",
+    "Water, sediment and aquatic life at nine stations, from the mountains to the sea"
+   ],
+   "muestra": null,
+   "espera": "2027-03-31",
+   "nota": [
+    "Informe tras tres meses de vigilancia.",
+    "Report after three months of monitoring."
+   ],
+   "p": null,
+   "fuente": "https://eldesconcierto.cl/medio-ambiente/gobierno-activa-plan-ambiental-cuenca-mapocho-maipo-derrames-los-bronces-habra-informe-marzo-2027-n5465296"
+  },
+  {
+   "quien": [
+    "PUCV",
+    "PUCV"
+   ],
+   "que": [
+    "Sedimentos del lecho del Maipo, entre Cuncumén y Santo Domingo",
+    "Maipo riverbed sediment, from Cuncumén to Santo Domingo"
+   ],
+   "muestra": "2026-12-20",
+   "espera": null,
+   "nota": null,
+   "p": [
+    -71.6002,
+    -33.6316
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/mundaca-presenta-denuncia-por-presunto-delito-ambiental-en-el-rio-maipo-y-cuestiona-al-gobierno-por-manejo-de-la-crisis/"
+  },
+  {
+   "quien": [
+    "Seremis de Salud y Agricultura",
+    "Regional health and agriculture offices"
+   ],
+   "que": [
+    "Agua del canal El Asilo",
+    "Water in the El Asilo canal"
+   ],
+   "muestra": "2026-12-23",
+   "espera": null,
+   "nota": null,
+   "p": null,
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "quien": [
+    "Esval y la Superintendencia de Servicios Sanitarios",
+    "Esval and the water services regulator"
+   ],
+   "que": [
+    "Metales del agua que se capta para beber en el Maipo bajo",
+    "Metals in the lower Maipo water taken for drinking"
+   ],
+   "muestra": null,
+   "espera": null,
+   "nota": null,
+   "p": null,
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "quien": [
+    "Facultad de Agronomía PUCV",
+    "PUCV School of Agronomy"
+   ],
+   "que": [
+    "Agua, suelo y cultivos en predios",
+    "Water, soil and crops on farms"
+   ],
+   "muestra": null,
+   "espera": null,
+   "nota": null,
+   "p": null,
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  }
+ ]
+}

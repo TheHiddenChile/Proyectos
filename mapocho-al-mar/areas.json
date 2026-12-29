@@ -114,8 +114,8 @@
     "Ojos de Mar Urban Wetland"
    ],
    "tipo": [
-    "Pública · San Antonio · 2024, con límites en revisión",
-    "Public · San Antonio · 2024, boundaries under review"
+    "Pública · San Antonio · 18 ha · 2024, con límites en revisión",
+    "Public · San Antonio · 18 ha · 2024, boundaries under review"
    ],
    "texto": [
     "Tres lagunas de Llolleo conectadas con la desembocadura del Maipo. Un tribunal ordenó revisar sus límites. No encontré análisis publicados.",
@@ -156,8 +156,8 @@
     "Las Cruces Marine Protected Area"
    ],
    "tipo": [
-    "Marina · El Tabo · 2005 · Universidad Católica",
-    "Marine · El Tabo · 2005 · Universidad Católica"
+    "Marina · El Tabo · 18 ha · 2005 · Universidad Católica",
+    "Marine · El Tabo · 18 ha · 2005 · Universidad Católica"
    ],
    "texto": [
     "Sin pesca desde hace cuatro décadas, y base de la estación que vigila esta costa. La simulación llega cerca el 8 de diciembre. No encontré resultados de metales.",
@@ -296,8 +296,8 @@
     "El Peral Lagoon Sanctuary"
    ],
    "tipo": [
-    "Santuario · El Tabo · 1975 · CONAF",
-    "Sanctuary · El Tabo · 1975 · CONAF"
+    "Santuario · El Tabo · 39 ha · 1975 · CONAF",
+    "Sanctuary · El Tabo · 39 ha · 1975 · CONAF"
    ],
    "texto": [
     "Laguna de agua dulce separada del mar por dunas. No tiene una conexión conocida con el derrame.",
@@ -324,6 +324,86 @@
     "A wooded ravine with its own water flowing to the sea. It receives no water from the Maipo."
    ],
    "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1110507"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -71.0744,
+    -33.7169
+   ],
+   "nombre": [
+    "Humedal Urbano Río Maipo de Isla de Maipo",
+    "Maipo River Urban Wetland, Isla de Maipo"
+   ],
+   "tipo": [
+    "Pública · 1.773 ha · reconocida en 2023",
+    "Public · 1,773 ha · recognized in 2023"
+   ],
+   "texto": [
+    "Casi todo queda río arriba de la junta y no recibe agua del Mapocho. Solo su tramo final, de unos 6 km, la recibe. No encontré resultados de metales de este humedal.",
+    "Almost all of it lies upriver of the junction and gets no Mapocho water. Only its final stretch, about 6 km, does. I found no metal results for this wetland."
+   ],
+   "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/01/30/43464/01/2262861.pdf"
+  },
+  {
+   "clase": "A",
+   "p": [
+    -71.1636,
+    -33.6916
+   ],
+   "nombre": [
+    "Humedal Urbano Río Maipo de Melipilla",
+    "Maipo River Urban Wetland, Melipilla"
+   ],
+   "tipo": [
+    "Pública · 2.321 ha · reconocida en 2025",
+    "Public · 2,321 ha · recognized in 2025"
+   ],
+   "texto": [
+    "El humedal urbano más grande de Chile cuando se reconoció. Contiene unos 40 km del Maipo que lleva agua del Mapocho. No encontré resultados de metales de este humedal.",
+    "The largest urban wetland in Chile when it was recognized. It holds about 40 km of the Maipo that carries Mapocho water. I found no metal results for this wetland."
+   ],
+   "fuente": "https://mma.gob.cl/rio-maipo-de-melipilla-ministerio-del-medio-ambiente-declara-el-humedal-urbano-mas-grande-de-chile/"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.6022,
+    -33.5341
+   ],
+   "nombre": [
+    "Humedal Urbano Laguna y Estero Cartagena",
+    "Cartagena Lagoon and Creek Urban Wetland"
+   ],
+   "tipo": [
+    "Pública · Cartagena · 22 ha · reconocida en 2021",
+    "Public · Cartagena · 22 ha · recognized in 2021"
+   ],
+   "texto": [
+    "Una barra de arena separa casi siempre la laguna del mar. Entre sus aves están el cisne coscoroba y el chorlo nevado. La simulación llega cerca el 8 de diciembre. No encontré mediciones.",
+    "A sand bar separates the lagoon from the sea most of the time. Its birds include the coscoroba swan and the snowy plover. The simulation gets close on 8 December. I found no measurements."
+   ],
+   "fuente": "https://sistemahumedales.mma.gob.cl/OficioHU/DetailsPublico/6"
+  },
+  {
+   "clase": "C",
+   "p": [
+    -71.6383,
+    -33.4815
+   ],
+   "nombre": [
+    "Santuario Dunas de La Chépica y Gota de Leche",
+    "La Chépica Dunes and Gota de Leche Sanctuary"
+   ],
+   "tipo": [
+    "Santuario · El Tabo · 270 ha · 2024",
+    "Sanctuary · El Tabo · 270 ha · 2024"
+   ],
+   "texto": [
+    "Protege dunas, humedales costeros y la hierba de El Tabo. Tiene 94 plantas que solo viven en Chile. La simulación llega cerca el 8 de diciembre. No encontré mediciones.",
+    "It protects dunes, coastal wetlands and the El Tabo milkvetch. It has 94 plants found only in Chile. The simulation gets close on 8 December. I found no measurements."
+   ],
+   "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/02/20/43781/01/2455944.pdf"
   }
  ]
 }
