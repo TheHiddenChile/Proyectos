@@ -45,6 +45,8 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `terreno_m.jpg`, `globo_m.jpg` y `relieve_m.json`: versiones livianas para celular o ahorro de datos.
 - `compromisos.json`: pedidos y anuncios públicos. `P` pendiente, `C` cumplido en parte, `L` cumplido.
 - `areas.json`: áreas protegidas y parques según su relación con el agua. `A` en el recorrido, `B` conectada con la desembocadura, `C` la simulación marina pasa a menos de 4 km, `U` parque urbano con cierres, `D` vecina sin contacto conocido.
+- `esencial.json`: preguntas y respuestas de la vista general. Revisar cada vez que cambie un dato.
+- `modos.js`: vista general y vista profesional, y controles plegables del mapa. `?modo=pro` abre la profesional.
 - `resultados.json`: análisis tomados, anunciados u ordenados que aún no se publican, con su fecha esperada.
 - `caudal.json`: caudal medio diario del Mapocho en Los Almendros.
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.

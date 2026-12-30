@@ -1,0 +1,96 @@
+{
+ "corte": "2026-12-29",
+ "preguntas": [
+  {
+   "id": "que",
+   "pregunta": [
+    "¿Qué pasó?",
+    "What happened?"
+   ],
+   "respuesta": [
+    "El 25 de noviembre una falla eléctrica detuvo las bombas de la mina Los Bronces, y una solución ácida con metales cayó al estero que alimenta el Mapocho. Después hubo más descargas. La mayor fue el 19 de diciembre.",
+    "On 25 November a power failure stopped the pumps at the Los Bronces mine, and an acid solution with metals fell into the creek that feeds the Mapocho. More discharges followed. The largest was on 19 December."
+   ],
+   "fuente": "https://snifa.sma.gob.cl/General/Descargar/2060100101657",
+   "ver": "historia"
+  },
+  {
+   "id": "llave",
+   "pregunta": [
+    "¿Puedo tomar agua de la llave?",
+    "Can I drink tap water?"
+   ],
+   "respuesta": [
+    "En las ciudades, sí: el Gobierno informa que es segura y que no tiene metales del derrame. Santiago dejó de usar el Mapocho el 1 de diciembre y recibe agua del Maipo y de pozos. Si tu agua viene de un pozo propio o un sistema rural, consulta antes a quien lo administra.",
+    "In cities, yes: the government reports it is safe and has no metals from the spill. Santiago stopped using the Mapocho on 1 December and gets water from the Maipo and wells. If your water comes from a private well or a rural system, check with whoever runs it first."
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/",
+   "ver": null
+  },
+  {
+   "id": "rio",
+   "pregunta": [
+    "¿Puedo acercarme al río?",
+    "Can I go near the river?"
+   ],
+   "respuesta": [
+    "El Gobierno pide evitar el contacto con el agua del río y de los canales, y no usarla para beber, cocinar ni lavar alimentos. No encontré la reapertura del Parque de la Familia, del Parque de los Reyes ni de las bajadas al río del Parque Mapocho Río.",
+    "The government asks people to avoid contact with river and canal water, and not to use it for drinking, cooking or washing food. I found no reopening for La Familia Park, Los Reyes Park or river access at Mapocho Río Park."
+   ],
+   "fuente": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml",
+   "ver": "a"
+  },
+  {
+   "id": "comer",
+   "pregunta": [
+    "¿Puedo comer verduras de la zona?",
+    "Can I eat vegetables from the area?"
+   ],
+   "respuesta": [
+    "El 26 de diciembre el Ministerio de Salud levantó la restricción a la venta de lechugas, salvo en el predio donde se halló una muestra contaminada. Lava los alimentos con agua de la llave, nunca del río. Solo encontré resultados completos de 12 verduras.",
+    "On 26 December the Health Ministry lifted the restriction on lettuce sales, except at the farm where a contaminated sample was found. Wash food with tap water, never river water. I found full results for only 12 vegetables."
+   ],
+   "fuente": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/",
+   "ver": null
+  },
+  {
+   "id": "mar",
+   "pregunta": [
+    "¿Llegó al mar?",
+    "Did it reach the sea?"
+   ],
+   "respuesta": [
+    "El Mapocho se une al Maipo, que llega al mar junto a San Antonio. El 20 de diciembre la Armada midió allí manganeso bajo la norma de riego. No encontré análisis publicados de peces ni mariscos. La mancha del mapa es una simulación.",
+    "The Mapocho joins the Maipo, which reaches the sea by San Antonio. On 20 December the Navy measured manganese there below the irrigation standard. I found no published tests of fish or shellfish. The patch on the map is a simulation."
+   ],
+   "fuente": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/muestras-de-la-armada-descartan-de-momento-alteracion-en-calidad-de-agua-de-la-region-de-valparaiso.shtml",
+   "ver": "costa"
+  },
+  {
+   "id": "visita",
+   "pregunta": [
+    "¿Puedo visitar la zona?",
+    "Can I visit the area?"
+   ],
+   "respuesta": [
+    "Sí, con información. Los museos, barrios y viñas no dependen del agua del río. En parques, playas y lugares junto al agua, confirma antes de ir si están abiertos y si hay avisos.",
+    "Yes, if you plan ahead. Museums, neighborhoods and wineries do not depend on river water. For parks, beaches and places by the water, check first that they are open and whether there are warnings."
+   ],
+   "fuente": null,
+   "ver": "t"
+  },
+  {
+   "id": "ahora",
+   "pregunta": [
+    "¿Está mejorando?",
+    "Is it getting better?"
+   ],
+   "respuesta": [
+    "El manganeso del río bajó mucho desde el 20 de diciembre, pero el 29 volvió a subir y marcó casi tres veces la norma de riego. El Gobierno lo atribuye a deshielos que arrastraron restos del derrame.",
+    "River manganese has fallen a lot since 20 December, but on the 29th it rose again to almost three times the irrigation standard. The government blames snowmelt that carried remains of the spill."
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/",
+   "ver": null
+  }
+ ]
+}
