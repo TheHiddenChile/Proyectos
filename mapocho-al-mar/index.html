@@ -138,7 +138,7 @@ body.historia aside,body.historia #tm,body.historia #cams,body.historia #lec,bod
 aside details p,aside details div{overflow-wrap:anywhere}#refs{list-style:none;margin:0;padding:0;font-size:13.5px}#refs li{padding-left:1.6em;text-indent:-1.6em;margin:0 0 11px;overflow-wrap:anywhere}.ct{font-size:.86em;color:var(--soft)!important;text-decoration:none!important;white-space:normal}.ct a{color:inherit;text-decoration:none}.ct a:hover,.ct a:focus-visible{text-decoration:underline}#hist p .ct{color:#c4ced4!important}.ct:hover,.ct:focus-visible{text-decoration:underline!important}
 /* dos públicos: .gral muestra lo esencial, .pro muestra todo */
 #modos{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:26px;background:var(--line)}#modos button{min-height:44px;padding:6px 4px;border:0;border-radius:22px;background:none;font-weight:700;font-size:14px;cursor:pointer}#modos button[aria-pressed=true]{background:var(--on);color:var(--onink)}#mdx{margin:6px 4px 18px!important}#mdm{width:100%;margin-top:18px;min-height:52px}
-.gral .sp_,.gral #vacs,.gral aside>.lead:not(#leadg),.gral #metb,.gral #cht,.gral #loc,.gral #lec [data-x=v],.gral.lec-a #card .tabs,.gral #mods details:not([data-k=antes],[data-k=recupera],[data-k=humedal],[data-k=llamar],[data-k=reportar],[data-k=avisos]),.pro #leadg,.pro #esen,.pro #chg,.gral #dia small,.gral.tema #esen,.gral.tema #leadg,.gral.tema #marca,.gral.tema h1{display:none!important}
+.gral .sp_,.gral #vacs,.gral #metb,.gral #cht,.gral #loc,.gral #lec [data-x=v],.gral.lec-a #card .tabs,.gral #mods details:not([data-k=antes],[data-k=recupera],[data-k=humedal],[data-k=llamar],[data-k=reportar],[data-k=avisos]),.pro #esen,.pro #chg,.gral #dia small,.gral.tema #esen,.gral.tema aside>.lead,.gral.tema #marca,.gral.tema h1{display:none!important}
 .gral #scom:has(#com:not([hidden])){display:none}.gral #tm{padding-bottom:12px}#chg{grid-column:1/-1;font-size:13px;color:var(--soft)}
 #esen h2{font-size:19px}#esen details{margin:0;padding:0}#esen summary{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;font-size:16px;font-weight:700;list-style:none}#esen summary::-webkit-details-marker{display:none}#esen summary::after{content:"+";font-size:22px;font-weight:500;line-height:1}#esen details[open]>summary::after{content:"−"}#esen details p{font-size:15.5px;line-height:1.5}#esen details .lk{margin-bottom:6px}#esen details:not(:has(.lk))[open]{padding-bottom:14px}#esen .hint{border-top:1px solid var(--line);padding-top:10px}
 /* mapa despejado: los controles se pliegan y muestran solo lo elegido */
@@ -158,7 +158,7 @@ aside details p,aside details div{overflow-wrap:anywhere}#refs{list-style:none;m
 <a id="logo" href="https://www.thehiddenchile.cl" target="_blank" rel="noopener" aria-label="The Hidden Chile"></a><div id="lang"><button class="b" id="facil" aria-pressed="false"></button><span style="flex:1"></span><button class="b" data-l="0">Español</button><button class="b" data-l="1">English</button></div>
 <div id="modos" role="group"><button id="mdg" aria-pressed="true"></button><button id="mdp" aria-pressed="false"></button></div><p id="mdx" class="hint"></p>
 <div id="busca"><label for="bq" id="bql"></label><input id="bq" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="bl2"><ul id="bl2" role="listbox" hidden></ul></div>
-<p id="marca" data-i="marca"></p><h1 data-i="h1"></h1><p class="lead" data-i="lead"></p><p class="lead" id="leadg"></p><section id="esen"></section><p id="dosd" data-i="dosd" hidden></p>
+<p id="marca" data-i="marca"></p><h1 data-i="h1"></h1><p class="lead" data-i="lead"></p><section id="esen"></section><p id="dosd" data-i="dosd" hidden></p>
 <section id="vacs" hidden aria-live="polite"><div id="vnum"></div><p id="vtx"></p><div id="mts"></div></section>
 <section class="sp_"><h2 id="legt"></h2><div id="leg"></div><p class="hint" data-i="hint"></p></section>
 <section id="scom"><h2 id="comt" data-i="com"></h2><select id="com" aria-labelledby="comt"></select><div id="card" aria-live="polite"></div></section>
@@ -177,5 +177,5 @@ aside details p,aside details div{overflow-wrap:anywhere}#refs{list-style:none;m
 </aside></main><div id="imp" aria-hidden="true"></div><dialog id="ficha" aria-labelledby="fn"></dialog>
 <script src="lib/three.min.js"></script>
 <script src="lib/OrbitControls.js"></script>
-<script src="textos.js?v=8ee0eac4"></script><script src="modos.js?v=4538babc"></script><script src="extras.js?v=31843a7f"></script><script src="mapa.js?v=80b10ece"></script>
+<script src="textos.js?v=8ee0eac4"></script><script src="modos.js?v=3295bdd7"></script><script src="extras.js?v=31843a7f"></script><script src="mapa.js?v=80b10ece"></script>
 </body></html>
