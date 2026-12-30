@@ -52,7 +52,8 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
 - `especies.json`: especies destacadas, con categoría de conservación, si viven solo en Chile, dónde se registraron y su fuente.
 - `ecos.json`: siete ecosistemas y las aguas subterráneas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.
-- `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud, latitud y tipo. `fiestas`: selección de fiestas del río y la costa.
+- `citas.json`: fichas en formato APA de todas las fuentes. Se genera con `python3 herramientas/citas.py`; ahí se agrega cada fuente nueva. En los textos, `{c:CLAVE}` pone la cita y `{c:OWN}`, «elaboración propia».
+- `turismo.json`: atractivos de Sernatur: nombre, comuna, grupo (`S` naturaleza, `Q` cultura), jerarquía, longitud, latitud y tipo. `fiestas`: selección de fiestas del río y la costa. `ribera`: atractivos a unos 150 metros de la ribera o en la desembocadura (`herramientas/ribera.py`).
 - `vida.json`: cierres y reaperturas (`T`) y balnearios históricos (`H`).
 - `puntos.json`: manganeso en doce lugares, en veces la norma de riego: valor más alto y último, con fecha y fuente.
 - `metales.json`: cobre y cadmio total en Los Almendros, primera muestra de cada día, con su norma de riego y el contraste de la DGA.

@@ -11,7 +11,8 @@
    "texto": [
     "Es la medición en San Enrique. Había bajado a 0,391 el día 28. Sigue bajo 0,6, la línea para volver a captar agua potable, y casi triplica la norma de riego.",
     "Measured at San Enrique. It had fallen to 0.391 on the 28th. It remains below 0.6, the level for resuming drinking water intake, and is almost three times the irrigation standard."
-   ]
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
   },
   {
    "id": "2026-12-29-b",
@@ -24,7 +25,8 @@
    "texto": [
     "También ordenó a la empresa vigilar agua, sedimentos, suelos y pozos hasta la desembocadura del Maipo, con un primer informe el 4 de enero.",
     "It also ordered the company to monitor water, sediment, soil and wells down to the mouth of the Maipo, with a first report on 4 January."
-   ]
+   ],
+   "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
   },
   {
    "id": "2026-12-27-a",
@@ -37,7 +39,8 @@
    "texto": [
     "Primera lectura diaria bajo 0,6 mg/L, la línea que se exige para volver a captar agua potable. La captación sigue cerrada.",
     "First daily reading below 0.6 mg/L, the level required to resume drinking water intake. The intake remains closed."
-   ]
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
   },
   {
    "id": "2026-12-27-b",
@@ -50,7 +53,8 @@
    "texto": [
     "Se revisaron ocho tipos de medición en 32 comunas. Solo 19 de 149 resultados esperables están publicados y son posteriores al 19 de diciembre.",
     "Eight types of measurement were reviewed in 32 municipalities. Only 19 of 149 expected results are published and postdate 19 December."
-   ]
+   ],
+   "fuente": "OWN"
   },
   {
    "id": "2026-12-25-a",
@@ -73,7 +77,8 @@
    "texto": [
     "El Gobierno ordenó reabrir todas las bocatomas de riego del Mapocho.",
     "The government ordered all Mapocho irrigation intakes reopened."
-   ]
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
   },
   {
    "id": "2026-12-28-a",
@@ -86,7 +91,8 @@
    "texto": [
     "El manganeso ahora se muestra con la serie oficial de San Enrique, diaria desde el 25 de noviembre. El 24 de diciembre se corrige de 0,795 a 0,83 mg/L.",
     "Manganese now uses the official San Enrique series, daily since 25 November. The 24 December value is corrected from 0.795 to 0.83 mg/L."
-   ]
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
   },
   {
    "id": "2026-12-28-b",
@@ -99,7 +105,8 @@
    "texto": [
     "Baja desde 0,470 del día anterior. Aún es casi el doble de la norma de riego, de 0,2. El Gobierno recomienda evitar el contacto con el río y los canales.",
     "Down from 0.470 the day before. It is still almost twice the irrigation standard of 0.2. The government advises avoiding contact with the river and canals."
-   ]
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
   }
  ]
 }

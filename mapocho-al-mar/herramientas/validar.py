@@ -90,6 +90,12 @@ es=json.loads((R/'esencial.json').read_text('utf8'));dia(es['corte'],'esencial')
 for p in es['preguntas']:
     if p['fuente'] and not p['fuente'].startswith('https://') or any(re.search(r'[<>{}]',x) or not 10<=len(x)<=420 for x in p['pregunta']+p['respuesta']): err.append(f"esencial {p['id']}: texto o fuente inválida")
 tu=json.loads((R/'turismo.json').read_text('utf8'))
+for n in tu.get('ribera',[]):
+    if n not in {a[0] for a in tu['atractivos']}: err.append(f'turismo ribera {n}: no está en la lista')
+CIT=json.loads((R/'citas.json').read_text('utf8'));CL={c[0] for c in CIT}|{'OWN'}
+for f_ in('textos.js','extras.js','modos.js','mapa.js'):
+    for k in re.findall(r'\{c:([A-Z0-9]+)\}',(R/f_).read_text('utf8')):
+        if k not in CL: err.append(f'{f_}: cita {k} sin ficha en herramientas/citas.py')
 if not tu['fuente'].startswith('https://lineasdebasepublicas.mma.gob.cl/'): err.append('turismo.json: fuente inesperada')
 for n,c,k,j,x,y,_ in tu['atractivos']:
     if k not in 'SQ' or j not in 'INRL' or re.search(r'[<>{}]',n+c) or not(-72.3<x<-70.2 and -34.4<y<-32.7): err.append(f'turismo {n}: dato inválido')
