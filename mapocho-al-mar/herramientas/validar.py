@@ -130,7 +130,7 @@ for k,o in me['series'].items():
 for e in json.loads((R/'especies.json').read_text('utf8'))['especies']:
     if e['cat'] not in ('CR','EN','VU','NT','LC') or e['amb'] not in ('agua','ribera','mar') or not e['fuentes'] or not all(f[0].startswith('https://') for f in e['fuentes']) or any(len(e[k])!=2 or not all(e[k]) for k in ('n','donde','sabe')): err.append(f"especie {e['sci']}: ficha incompleta")
 import hashlib
-for f in ('textos.js','extras.js','mapa.js'):
+for f in ('textos.js','extras.js','mapa.js','modos.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)

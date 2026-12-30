@@ -49,7 +49,16 @@ async def main():
             # el panel conserva lo elegido al cambiar de lectura
             await J("document.querySelector('#rs').value='Talagante';0");await C('#lec [data-x=v]');ok(await J("document.querySelector('#rs').value==='Talagante'"),nom+' cambiar de lectura no borra lo elegido')
             await J("document.querySelector('#lang [data-l=\"1\"]').click()");await W(300);ok(await J("/Who do I call/.test(document.querySelector('#mods').innerText)"),nom+' idioma rehace el panel')
-            print(nom,'errores',E)
+            # cada tabla se descarga, con sus filas y sin marcas internas
+            await J("window.__b=[];const u0=URL.createObjectURL;URL.createObjectURL=b=>{__b.push(b);return u0.call(URL,b)};HTMLAnchorElement.prototype.click=function(){};0")
+            for k in await J("[...document.querySelectorAll('[data-csv]')].map(b=>b.dataset.csv)"):
+                await J(f"__b.length=0;document.querySelector('[data-csv={k}]').click()");x=await J("__b[0]?.text()") or '';ok(x.count('\n')>2 and not any(y in x for y in('{c:','undefined','<a ','[object')),f'{nom} descarga {k}')
+            # ocultar una clase en la leyenda la quita también de la lista
+            for l,k in(('a','A'),('t','S')):
+                a=await J(f"MAM.lectura('{l}');document.querySelectorAll('#card button').length");d=await J(f"document.querySelector('#leg [data-k={k}]').click(),document.querySelectorAll('#card button').length");ok(d<a,f'{nom} ocultar {l} {k}')
+            # de profesional a general no quedan colores ni alturas sin control
+            await J("document.querySelector('#mdp').click();MAM.lectura('c');MAM.S.col='w';document.querySelector('#modo [data-v=blo]').click();document.querySelector('#mdg').click()");ok(await J("MAM.S.col==='c'&&MAM.S.modo==='rel'"),nom+' general limpia la vista')
+            print(nom,'errores',E);ok(not E,nom+' sin errores')
             if nom=='pc':
                 await q.pdf(path='k_print.pdf',prefer_css_page_size=True)
         print(n,'pruebas,',len(F),'fallas');await b.close()
