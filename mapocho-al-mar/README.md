@@ -2,6 +2,8 @@
 
 Observatorio ciudadano en 3D del derrame de la mina Los Bronces (Chile, 2026): del globo terráqueo a la cuenca, y del Mapocho al Pacífico, comuna por comuna y día a día.
 
+El objetivo de este panel es contribuir a registrar, integrar y difundir antecedentes sobre el trayecto de los ríos Mapocho y Maipo.
+
 **Ver el mapa:** https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
 Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](https://www.linkedin.com/in/jos%C3%A9-ar%C3%A1nguiz/) y el [Dr. Humberto Rivas Ortega](https://www.linkedin.com/in/humberto-rivas-ortega-00b70834/). No representa a ninguna universidad ni organismo público. No es una fuente oficial ni reemplaza los avisos de las autoridades de salud.
