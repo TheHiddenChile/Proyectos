@@ -77,6 +77,18 @@ zo=json.loads((R/'zonas.json').read_text('utf8'));noms={a['nombre'][0] for a in 
 for n in noms^set(zo): err.append(f'zonas.json y areas.json no calzan: {n}')
 for n,z in zo.items():
     if any(len(r)<4 or not all(-72.5<x<-69.5 and -34.5<y<-32.5 for x,y in r) for k in 'gz' for r in z[k]): err.append(f'zona {n}: contorno inválido o fuera de la región')
+vh=json.loads((R/'visita.json').read_text('utf8'));dia(vh['corte'],'visita')
+if (hoy-date.fromisoformat(vh['corte'])).days>2: avi.append('visita.json: la lista de cierres tiene más de dos días')
+for i,x in enumerate(vh['lugares']):
+    if x['estado'] not in 'ARC': err.append(f'visita {i}: estado desconocido')
+    if x['p'] and not(-72.5<x['p'][0]<-69.5 and -34.5<x['p'][1]<-32.5): err.append(f'visita {i}: punto fuera del mapa')
+    if not x['fuente'].startswith('https://') or any(re.search(r'[<>{}]',y) or not 5<=len(y)<=260 for k in ('nombre','texto') for y in x[k]): err.append(f'visita {i}: falta fuente o texto fuera de medida')
+ar=json.loads((R/'agua_rural.json').read_text('utf8'));dia(ar['corte'],'agua rural')
+for x in ar['sistemas']:
+    if x['comuna'] not in N or not 0<=x['km']<=ar['km']: err.append(f"agua rural {x['cod']}: comuna o distancia inválida")
+    if 'mn' in x:
+        dia(x['fecha'],f"agua rural {x['cod']}")
+        if x['mn']>ar['limite_mn']: avi.append(f"agua rural {x['nombre']}: manganeso sobre el límite. El texto del módulo dice que todos están bajo él: corregir")
 rs=json.loads((R/'resultados.json').read_text('utf8'));dia(rs['corte'],'resultados')
 for i,c in enumerate(rs['resultados']):
     if c['muestra']: dia(c['muestra'],f'resultado {i}')

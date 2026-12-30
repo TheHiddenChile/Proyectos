@@ -1,0 +1,163 @@
+{
+ "corte": "2026-12-30",
+ "lugares": [
+  {
+   "estado": "C",
+   "nombre": [
+    "Parque de la Familia, Quinta Normal",
+    "La Familia Park, Quinta Normal"
+   ],
+   "p": [
+    -70.6819,
+    -33.4231
+   ],
+   "texto": [
+    "Cerrado por completo desde el 23 de diciembre, mientras se mide el agua. No encontré fecha de reapertura.",
+    "Fully closed since 23 December while the water is tested. I found no reopening date."
+   ],
+   "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
+  },
+  {
+   "estado": "C",
+   "nombre": [
+    "Parque de los Reyes, Santiago",
+    "Los Reyes Park, Santiago"
+   ],
+   "p": [
+    -70.663,
+    -33.4308
+   ],
+   "texto": [
+    "Cierre preventivo del municipio desde el 24 de diciembre. Reabrirá según lo que indique la Dirección General de Aguas. No encontré la fecha.",
+    "Closed by the municipality as a precaution since 24 December. Reopening depends on the water authority. I found no date."
+   ],
+   "fuente": "https://www.munistgo.cl/cierre-preventivo-del-parque-de-los-reyes-por-emergencia-ambiental-del-rio-mapocho/"
+  },
+  {
+   "estado": "C",
+   "nombre": [
+    "Campings junto al río, Talagante",
+    "Riverside campsites, Talagante"
+   ],
+   "p": [
+    -70.9351,
+    -33.6594
+   ],
+   "texto": [
+    "El municipio ordenó clausurarlos, según informó el alcalde el 20 de diciembre. No encontré su reapertura.",
+    "The municipality ordered them closed, as the mayor reported on 20 December. I found no reopening."
+   ],
+   "fuente": "https://www.24horas.cl/actualidad/nacional/alcalde-de-talagante-derrame-los-bronces-chernobil"
+  },
+  {
+   "estado": "R",
+   "nombre": [
+    "Parque Mapocho Río, Cerro Navia",
+    "Mapocho Río Park, Cerro Navia"
+   ],
+   "p": [
+    -70.732,
+    -33.4132
+   ],
+   "texto": [
+    "Las dos bajadas al río están cerradas desde el 23 de diciembre. No toques el agua ni dejes que tu mascota lo haga.",
+    "Both river access points have been closed since 23 December. Do not touch the water or let pets do so."
+   ],
+   "fuente": "https://www.pauta.cl/actualidad/2026/12/23/parquemet-adopta-medidas-por-contaminacion-del-rio-mapocho-revisa-los-recintos-afectados.html"
+  },
+  {
+   "estado": "R",
+   "nombre": [
+    "Desembocadura y humedal del Maipo",
+    "Maipo river mouth and wetland"
+   ],
+   "p": [
+    -71.6266,
+    -33.6215
+   ],
+   "texto": [
+    "La costa y el estuario están en vigilancia. No encontré un cierre, pero confirma antes de ir. Quédate en los senderos y no toques el agua.",
+    "The coast and estuary are being monitored. I found no closure, but check before you go. Stay on the trails and do not touch the water."
+   ],
+   "fuente": "https://www.elmostrador.cl/aqui-valparaiso/2026/12/28/crisis-del-maipo-las-brechas-de-informacion-en-el-monitoreo-del-agua/"
+  },
+  {
+   "estado": "R",
+   "nombre": [
+    "Playas de Llolleo y Santo Domingo",
+    "Llolleo and Santo Domingo beaches"
+   ],
+   "p": [
+    -71.6283,
+    -33.6137
+   ],
+   "texto": [
+    "No están entre las habilitadas para bañarse esta temporada. El 22 de diciembre se tomaron muestras en Llolleo y Marbella; la plataforma oficial solo publica color, acidez y temperatura, no metales.",
+    "They are not among the beaches cleared for swimming this season. Samples were taken at Llolleo and Marbella on 22 December; the official platform shows only color, acidity and temperature, not metals."
+   ],
+   "fuente": "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html",
+   "fuente2": "https://www.elmostrador.cl/revista-jengibre/viajes/2026/12/21/playas-aptas-para-el-bano-en-chile-cuales-estan-habilitadas-este-verano-2027/"
+  },
+  {
+   "estado": "A",
+   "nombre": [
+    "Piscina Tupahue, cerro San Cristóbal",
+    "Tupahue pool, San Cristóbal hill"
+   ],
+   "p": [
+    -70.6235,
+    -33.4158
+   ],
+   "texto": [
+    "Reabrió el 27 de diciembre. Se había cerrado para guardar su agua ante un posible corte.",
+    "It reopened on 27 December. It had closed to save its water in case of a supply cut."
+   ],
+   "fuente": "https://www.24horas.cl/actualidad/nacional/piscina-tupahue-reabrira-este-domingo-tras-medidas-por-alerta-sanitaria"
+  },
+  {
+   "estado": "A",
+   "nombre": [
+    "Playa Chica de Cartagena",
+    "Playa Chica, Cartagena"
+   ],
+   "p": null,
+   "texto": [
+    "Es la única habilitada para el baño que informa la Capitanía de Puerto de San Antonio esta temporada.",
+    "It is the only beach the San Antonio harbor authority lists as cleared for swimming this season."
+   ],
+   "fuente": "https://www.elmostrador.cl/revista-jengibre/viajes/2026/12/21/playas-aptas-para-el-bano-en-chile-cuales-estan-habilitadas-este-verano-2027/"
+  },
+  {
+   "estado": "A",
+   "nombre": [
+    "Playas de Algarrobo",
+    "Algarrobo beaches"
+   ],
+   "p": [
+    -71.6693,
+    -33.3604
+   ],
+   "texto": [
+    "Habilitadas para el baño: Las Cadenas, El Pejerrey, El Yachting, Canelo y Canelillo.",
+    "Cleared for swimming: Las Cadenas, El Pejerrey, El Yachting, Canelo and Canelillo."
+   ],
+   "fuente": "https://duplos.cl/actualidad/marejadas-chile-domingo-27-diciembre-playas-aptas-algarrobo-el-quisco-el-tabo/298691/2026/12/27/"
+  },
+  {
+   "estado": "A",
+   "nombre": [
+    "Playas de El Quisco y El Tabo",
+    "El Quisco and El Tabo beaches"
+   ],
+   "p": [
+    -71.7015,
+    -33.4254
+   ],
+   "texto": [
+    "Habilitadas para el baño: Los Corsarios y Punta de Tralca, en El Quisco, y Las Cruces Chica, en El Tabo.",
+    "Cleared for swimming: Los Corsarios and Punta de Tralca, in El Quisco, and Las Cruces Chica, in El Tabo."
+   ],
+   "fuente": "https://duplos.cl/actualidad/marejadas-chile-domingo-27-diciembre-playas-aptas-algarrobo-el-quisco-el-tabo/298691/2026/12/27/"
+  }
+ ]
+}

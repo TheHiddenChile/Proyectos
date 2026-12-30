@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-29",
+ "corte": "2026-12-30",
  "fuentes": {
   "SMA": [
    "SMA, con muestras de la empresa",
@@ -45,6 +45,16 @@
    "ACHIPIA, minuta 15 actualizada al 27 de diciembre",
    "ACHIPIA, report 15, updated 27 December",
    "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
+  ],
+  "MP": [
+   "DGA, en la plataforma del Ministerio de Salud",
+   "Water authority (DGA), on the Health Ministry platform",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  "D9": [
+   "DGA, informe de ensayo 429-26",
+   "Water authority (DGA), test report 429-26",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20429-26.pdf"
   ]
  },
  "puntos": [
@@ -160,7 +170,7 @@
    "alto": [
     112,
     "2026-12-19",
-    "BB"
+    "D9"
    ],
    "ultimo": null
   },
@@ -177,6 +187,38 @@
     72,
     "2026-12-04",
     "GS"
+   ],
+   "ultimo": null
+  },
+  {
+   "nombre": [
+    "Pudahuel, tras recibir al estero Colina",
+    "Pudahuel, below the Colina creek junction"
+   ],
+   "p": [
+    -70.82371,
+    -33.44723
+   ],
+   "alto": [
+    19,
+    "2026-12-21",
+    "MP"
+   ],
+   "ultimo": null
+  },
+  {
+   "nombre": [
+    "Maipú, tras el Zanjón de la Aguada",
+    "Maipú, below the Zanjón de la Aguada"
+   ],
+   "p": [
+    -70.80286,
+    -33.49252
+   ],
+   "alto": [
+    9.9,
+    "2026-12-21",
+    "MP"
    ],
    "ultimo": null
   },
@@ -212,7 +254,7 @@
    "alto": [
     19,
     "2026-12-21",
-    "BB"
+    "MP"
    ],
    "ultimo": null
   },
@@ -228,12 +270,12 @@
    "alto": [
     4.3,
     "2026-12-22",
-    "BB"
+    "MP"
    ],
    "ultimo": [
     4.3,
     "2026-12-22",
-    "BB"
+    "MP"
    ]
   },
   {

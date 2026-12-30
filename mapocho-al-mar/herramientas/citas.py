@@ -132,6 +132,14 @@ P35|https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posi
 P36|https://www.t13.cl/noticia/nacional/talagante-advierte-agricultores-perderan-toda-su-siembra-por-contaminacion-del-20-12-2026|T13|=|T13|2026|20 de diciembre|[Talagante advierte pérdidas de siembra por la contaminación]|
 P37|https://www.timeline.cl/mapocho-fallas-de-contencion-manganeso-y-riesgo-en-las-napas-bajo-analisis-de-expertos-de-la-ucn/|Timeline|=|Timeline|2026|diciembre|[Riesgo en las napas, según expertos de la UCN]|
 P38|https://algarroboaldia.cl/2020/12/05/especies-lista-roja-conservacion/|Algarrobo al Día|=|Algarrobo al Día|2020|5 de diciembre|[Especies en la lista roja de conservación]|
+MSP|https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html|Ministerio de Salud|Ministry of Health|Ministerio de Salud de Chile|2026|29 de diciembre|Vigilancia de la calidad del agua|Departamento de Estadísticas e Información de Salud
+D29|https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20429-26.pdf|DGA|=|Dirección General de Aguas|2026||Informe de ensayo 429-26|Ministerio de Obras Públicas
+MMD|https://github.com/Saryace/mapocho-maipo-data|mapocho-maipo-data|=|Autores de mapocho-maipo-data|2026|29 de diciembre|mapocho-maipo-data: sistemas de agua potable rural de la Dirección de Obras Hidráulicas y otros datos [Conjunto de datos]|GitHub
+MSIG|https://mapochosignal.org/ciencia|Mapocho Signal|=|Mapocho Signal|2026|recuperado el 30 de diciembre|[Lecturas de la estación Los Almendros cada 30 minutos]|
+OMN|https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-chemical-fact-sheet.pdf|OMS|WHO|Organización Mundial de la Salud|s. f.||Nitrate and nitrite: chemical fact sheet|
+COP|https://browser.dataspace.copernicus.eu/|Copernicus|=|Programa Copernicus de la Unión Europea|2026|recuperado el 30 de diciembre|Copernicus Browser|
+P39|https://www.elmostrador.cl/revista-jengibre/viajes/2026/12/21/playas-aptas-para-el-bano-en-chile-cuales-estan-habilitadas-este-verano-2027/|El Mostrador|=|El Mostrador|2026|21 de diciembre|Playas aptas para el baño en Chile: cuáles están habilitadas este verano 2027|
+P40|https://duplos.cl/actualidad/marejadas-chile-domingo-27-diciembre-playas-aptas-algarrobo-el-quisco-el-tabo/298691/2026/12/27/|Duplos|=|Duplos|2026|27 de diciembre|Marejadas en Chile: qué pasa con las playas este domingo y cuáles son aptas para el baño en el litoral central|
 '''
 N=lambda s:unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower()
 E=[]

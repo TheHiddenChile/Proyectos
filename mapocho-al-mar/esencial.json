@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-29",
+ "corte": "2026-12-30",
  "preguntas": [
   {
    "id": "que",
@@ -21,8 +21,8 @@
     "Can I drink tap water?"
    ],
    "respuesta": [
-    "En las ciudades, sí: el Gobierno informa que es segura y que no tiene metales del derrame. Santiago dejó de usar el Mapocho el 1 de diciembre y recibe agua del Maipo y de pozos. Si tu agua viene de un pozo propio o un sistema rural, consulta antes a quien lo administra.",
-    "In cities, yes: the government reports it is safe and has no metals from the spill. Santiago stopped using the Mapocho on 1 December and gets water from the Maipo and wells. If your water comes from a private well or a rural system, check with whoever runs it first."
+    "En las ciudades, sí: el Gobierno informa que es segura y que no tiene metales del derrame. En el campo depende del sistema: de los 19 que están a menos de 5 km del recorrido, 7 tienen resultados publicados, todos bajo el límite de manganeso. De los otros 12 no encontré ninguno: consulta a quien administra el tuyo.",
+    "In cities, yes: the government reports it is safe and has no metals from the spill. In rural areas it depends on the system: of the 19 within 5 km of the route, 7 have published results, all below the manganese limit. For the other 12 I found none: ask whoever runs yours."
    ],
    "fuente": "https://www.gob.cl/reportemapocho/",
    "ver": null
@@ -73,8 +73,8 @@
     "Can I visit the area?"
    ],
    "respuesta": [
-    "Sí, con información. Los museos, barrios y viñas no dependen del agua del río. En parques, playas y lugares junto al agua, confirma antes de ir si están abiertos y si hay avisos.",
-    "Yes, if you plan ahead. Museums, neighborhoods and wineries do not depend on river water. For parks, beaches and places by the water, check first that they are open and whether there are warnings."
+    "Sí, con información. Los museos, barrios y viñas no dependen del agua del río. Hay parques cerrados junto al Mapocho y playas habilitadas en la costa: la lista está abajo, en «¿Qué puedo visitar hoy?».",
+    "Yes, if you plan ahead. Museums, neighborhoods and wineries do not depend on river water. Some parks by the Mapocho are closed and some coastal beaches are cleared for swimming: see the list below, under \"What can I visit today?\"."
    ],
    "fuente": null,
    "ver": "t"

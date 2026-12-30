@@ -38,6 +38,8 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 
 - `index.html`, `mapa.js`, `textos.js`: la página. Todos los textos, en español e inglés, están en `textos.js`.
 - `datos.json`: fecha de corte, mediciones diarias y hechos, cada uno con su fuente. `san_enrique` es la serie principal; `los_almendros`, la que entrega la empresa a la SMA; `dga_los_almendros`, el contraste de la DGA. Cambia en la actualización diaria.
+- `visita.json`: lugares abiertos, con cuidado o cerrados (`A`, `R`, `C`), con fecha de revisión. Conviene revisarlo a diario: pasados dos días, el panel avisa que puede estar desactualizado.
+- `agua_rural.json`: sistemas de agua potable rural a menos de 5 km del recorrido y su resultado publicado, si existe. Lo genera `herramientas/agua_rural.py`.
 - `vacios.json`: qué resultados públicos hay por comuna. Estados: `P` publicado y posterior al 19 de diciembre, `V` publicado pero anterior, `M` tomado o informado sin detalle por comuna, `N` no se encontró. `textos` guarda cada estado con su explicación y fuente; `comunas` apunta a esa lista.
 - `extras.js`: buscador y ficha por comuna, impresión, historia guiada, antes y después, recuperación, humedal, reloj de respuestas, reportes, avisos, descarga de datos y lectura fácil.
 - `recuperacion.json`: señales de que el río vuelve a su estado anterior. Mismos estados que `compromisos.json`.
@@ -113,6 +115,7 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 - Comunas: Biblioteca del Congreso Nacional, vía [chile-geojson](https://github.com/caracena/chile-geojson). Costa: GSHHG. Países: Natural Earth. Relieve del globo: UIT-R P.1511. Motor 3D: [three.js r128](lib/LICENSE-three.txt) (MIT).
 - Contornos de áreas protegidas y humedales urbanos: SIMBIO, Ministerio del Medio Ambiente, consultado el 29-12-2026 (`herramientas/limites.py`). Los dos parques urbanos: © colaboradores de OpenStreetMap, ODbL.
 - Caudal en Los Almendros: Dirección General de Aguas, provisorio; recopilado por Minería Transparente y [Guillermo A. Olivares](https://github.com/gaolivaresm/mapocho-2026), CC BY 4.0.
+- Agua potable rural: registro de la Dirección de Obras Hidráulicas, vía [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data) (MIT). Resultados: [Vigilancia de la calidad del agua](https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html), Ministerio de Salud, datos preliminares, consultados el 30-12-2026.
 - Turismo: [atractivos turísticos de Sernatur](https://lineasdebasepublicas.mma.gob.cl/datos_abiertos/dataset/atractivos-turisticos), versión 2020.
 - Observaciones de especies: proyecto RIO MAPOCHO en [iNaturalist](https://www.inaturalist.org/projects/rio-mapocho-75c1d6d4-1005-4ac8-9744-7f05c49546d4). Solo se usan conteos.
 - Calidad del agua: [Laboratorio Ambiental de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/), [Reporte Mapocho](https://www.gob.cl/reportemapocho/), ACHIPIA, PUCV y UPLA. Parte de la recopilación por punto viene de mapocho_sim.

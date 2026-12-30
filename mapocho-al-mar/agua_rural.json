@@ -1,0 +1,271 @@
+{
+ "corte": "2026-12-30",
+ "km": 5,
+ "total": 123,
+ "limite_mn": 0.1,
+ "limite_nitrato": 50,
+ "fuente": "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html",
+ "fuente_sistemas": "https://github.com/Saryace/mapocho-maipo-data",
+ "sistemas": [
+  {
+   "cod": "SSR001156",
+   "nombre": "Casas de Pudahuel",
+   "comuna": "Pudahuel",
+   "p": [
+    -70.82219,
+    -33.4333
+   ],
+   "km": 0.2,
+   "arranques": 81,
+   "personas": 251,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 17.7
+  },
+  {
+   "cod": "SSR003323",
+   "nombre": "Quincanque",
+   "comuna": "San Pedro",
+   "p": [
+    -71.42902,
+    -33.79205
+   ],
+   "km": 0.3,
+   "arranques": 146,
+   "personas": 453
+  },
+  {
+   "cod": "SSR001945",
+   "nombre": "El Trebal",
+   "comuna": "Padre Hurtado",
+   "p": [
+    -70.82726,
+    -33.5447
+   ],
+   "km": 0.4,
+   "arranques": 130,
+   "personas": 403,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 46.7
+  },
+  {
+   "cod": "SSR001947",
+   "nombre": "Pelvín",
+   "comuna": "Peñaflor",
+   "p": [
+    -70.91565,
+    -33.60551
+   ],
+   "km": 0.4,
+   "arranques": 82,
+   "personas": 254,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 39.6
+  },
+  {
+   "cod": "SSR001946",
+   "nombre": "La Esperanza Santa Mónica",
+   "comuna": "Padre Hurtado",
+   "p": [
+    -70.86522,
+    -33.55448
+   ],
+   "km": 0.5,
+   "arranques": 1970,
+   "personas": 6107,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 55.2
+  },
+  {
+   "cod": "SSR001172",
+   "nombre": "Santa Mariana La Manresa",
+   "comuna": "Talagante",
+   "p": [
+    -70.99021,
+    -33.69855
+   ],
+   "km": 1.0,
+   "arranques": 168,
+   "personas": 521,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 53.1
+  },
+  {
+   "cod": "SSR001904",
+   "nombre": "Huechún Bajo",
+   "comuna": "Melipilla",
+   "p": [
+    -71.28927,
+    -33.71122
+   ],
+   "km": 1.7,
+   "arranques": 620,
+   "personas": 1922
+  },
+  {
+   "cod": "SSR001915",
+   "nombre": "San Valentín La Unión",
+   "comuna": "Melipilla",
+   "p": [
+    -71.35498,
+    -33.77338
+   ],
+   "km": 1.7,
+   "arranques": 229,
+   "personas": 710
+  },
+  {
+   "cod": "SSR001161",
+   "nombre": "La Red",
+   "comuna": "El Monte",
+   "p": [
+    -71.04166,
+    -33.69591
+   ],
+   "km": 2.0,
+   "arranques": 280,
+   "personas": 868,
+   "mn": 0.02,
+   "bajo": 1,
+   "fecha": "2026-12-20",
+   "nitrato": 54.5
+  },
+  {
+   "cod": "SSR002253",
+   "nombre": "La Vega",
+   "comuna": "Melipilla",
+   "p": [
+    -71.18606,
+    -33.72119
+   ],
+   "km": 2.0,
+   "arranques": 100,
+   "personas": 310
+  },
+  {
+   "cod": "SSR001158",
+   "nombre": "Chiñihue",
+   "comuna": "El Monte",
+   "p": [
+    -71.083,
+    -33.69002
+   ],
+   "km": 2.1,
+   "arranques": 962,
+   "personas": 2982
+  },
+  {
+   "cod": "SSR001167",
+   "nombre": "San Antonio de Naltahua",
+   "comuna": "Isla de Maipo",
+   "p": [
+    -71.02334,
+    -33.73786
+   ],
+   "km": 2.7,
+   "arranques": 600,
+   "personas": 1860
+  },
+  {
+   "cod": "SSR001901",
+   "nombre": "Codigua El Esfuerzo",
+   "comuna": "Melipilla",
+   "p": [
+    -71.32402,
+    -33.7594
+   ],
+   "km": 2.9,
+   "arranques": 953,
+   "personas": 2954
+  },
+  {
+   "cod": "SSR001168",
+   "nombre": "San Vicente de Naltahua",
+   "comuna": "Isla de Maipo",
+   "p": [
+    -70.98758,
+    -33.72794
+   ],
+   "km": 3.4,
+   "arranques": 365,
+   "personas": 1132
+  },
+  {
+   "cod": "SSR001914",
+   "nombre": "San Manuel",
+   "comuna": "Melipilla",
+   "p": [
+    -71.27738,
+    -33.76694
+   ],
+   "km": 3.4,
+   "arranques": 262,
+   "personas": 812
+  },
+  {
+   "cod": "SSR001159",
+   "nombre": "El Rosario Los Olmos",
+   "comuna": "El Monte",
+   "p": [
+    -71.00372,
+    -33.65862
+   ],
+   "km": 3.5,
+   "arranques": 292,
+   "personas": 905
+  },
+  {
+   "cod": "SSR001801",
+   "nombre": "Cuncumén",
+   "comuna": "San Antonio",
+   "p": [
+    -71.41964,
+    -33.73353
+   ],
+   "km": 4.3,
+   "arranques": 739,
+   "personas": 2291,
+   "mn": 0.03,
+   "bajo": 0,
+   "fecha": "2026-12-23",
+   "nitrato": 30
+  },
+  {
+   "cod": "SSR001692",
+   "nombre": "San Juan",
+   "comuna": "San Antonio",
+   "p": [
+    -71.53807,
+    -33.6342
+   ],
+   "km": 4.8,
+   "arranques": 301,
+   "personas": 933,
+   "nota": [
+    "Hay una muestra de red en el sector San Juan, bajo el límite, pero la fuente no dice si es de este sistema.",
+    "There is a network sample from the San Juan area, below the limit, but the source does not say whether it is from this system."
+   ]
+  },
+  {
+   "cod": "SSR001944",
+   "nombre": "El Curato",
+   "comuna": "Padre Hurtado",
+   "p": [
+    -70.81964,
+    -33.59364
+   ],
+   "km": 4.8,
+   "arranques": 108,
+   "personas": 335
+  }
+ ]
+}

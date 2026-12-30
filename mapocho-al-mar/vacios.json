@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-28",
+ "corte": "2026-12-30",
  "textos": [
   [
    "M",
@@ -208,6 +208,66 @@
    "Canal Las Mercedes: 0,21 mg/L de manganeso el 26 de diciembre, apenas sobre la norma de riego de 0,2, y 0,254 de cobre. El canal Esperanza Bajo volvió a tener agua ese día; no encontré su valor de manganeso con fecha.",
    "Las Mercedes canal: 0.21 mg/L of manganese on 26 December, just above the irrigation standard of 0.2, and 0.254 of copper. Esperanza Bajo canal had water again that day; I found no dated manganese value for it.",
    "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
+  ],
+  [
+   "P",
+   "La DGA midió 3,79 mg/L de manganeso el 21 de diciembre, tras la junta con el estero Colina: unas 19 veces la norma de riego. No encontré una medición posterior aquí.",
+   "On 21 December the water authority measured 3.79 mg/L of manganese below the Colina creek junction: about 19 times the irrigation standard. I found no later reading here.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "La DGA midió 1,98 mg/L de manganeso el 21 de diciembre, tras la junta con el Zanjón de la Aguada: unas 10 veces la norma de riego. No encontré una medición posterior aquí.",
+   "On 21 December the water authority measured 1.98 mg/L of manganese below the Zanjón de la Aguada junction: about 10 times the irrigation standard. I found no later reading here.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "La DGA midió 3,84 mg/L de manganeso el 21 de diciembre en la estación El Monte, en el límite con Talagante: unas 19 veces la norma de riego. Tres días antes eran 0,427.",
+   "On 21 December the water authority measured 3.84 mg/L of manganese at El Monte station, on the border with Talagante: about 19 times the irrigation standard. Three days earlier it was 0.427.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "La DGA midió en el Maipo 0,864 mg/L de manganeso en Cabimbao y 0,855 en el puente Lo Gallardo el 22 de diciembre, unas cuatro veces la norma de riego. No está probado que venga del derrame.",
+   "On 22 December the water authority measured 0.864 mg/L of manganese in the Maipo at Cabimbao and 0.855 at Lo Gallardo bridge, about four times the irrigation standard. It is not proven that it comes from the spill.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Sistema rural Casas de Pudahuel: bajo 0,02 mg/L de manganeso el 20 de diciembre; el límite es 0,1. No encontré el detalle del resto de la comuna.",
+   "Casas de Pudahuel rural system: below 0.02 mg/L of manganese on 20 December; the limit is 0.1. I found no detail for the rest of the municipality.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Sistema rural Pelvín: bajo 0,02 mg/L de manganeso el 20 de diciembre; el límite es 0,1. No encontré el detalle del resto de la comuna.",
+   "Pelvín rural system: below 0.02 mg/L of manganese on 20 December; the limit is 0.1. I found no detail for the rest of the municipality.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Sistemas rurales El Trebal y La Esperanza: bajo 0,02 mg/L de manganeso el 20 de diciembre; el límite es 0,1. En La Esperanza el nitrato marcó 55,2 mg/L, sobre el límite de 50: es otro problema y no está probado que tenga relación con el derrame.",
+   "El Trebal and La Esperanza rural systems: below 0.02 mg/L of manganese on 20 December; the limit is 0.1. At La Esperanza nitrate measured 55.2 mg/L, above the limit of 50: a separate problem, with no proven link to the spill.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Sistema rural Santa Mariana La Manresa: bajo 0,02 mg/L de manganeso el 20 de diciembre; el límite es 0,1. El nitrato marcó 53,1 mg/L, sobre el límite de 50: es otro problema y no está probado que tenga relación con el derrame.",
+   "Santa Mariana La Manresa rural system: below 0.02 mg/L of manganese on 20 December; the limit is 0.1. Nitrate measured 53.1 mg/L, above the limit of 50: a separate problem, with no proven link to the spill.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Sistema rural La Red: bajo 0,02 mg/L de manganeso el 20 de diciembre; el límite es 0,1. El nitrato marcó 54,5 mg/L, sobre el límite de 50: es otro problema y no está probado que tenga relación con el derrame.",
+   "La Red rural system: below 0.02 mg/L of manganese on 20 December; the limit is 0.1. Nitrate measured 54.5 mg/L, above the limit of 50: a separate problem, with no proven link to the spill.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Entre el 20 y el 24 de diciembre, las plantas y redes de San Antonio, Santo Domingo y Cuncumén midieron a lo más 0,03 mg/L de manganeso. El límite es 0,1.",
+   "From 20 to 24 December, the plants and networks of San Antonio, Santo Domingo and Cuncumén measured at most 0.03 mg/L of manganese. The limit is 0.1.",
+   "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
   ]
  ],
  "comunas": {
@@ -238,8 +298,8 @@
    "pozos": 8
   },
   "El Monte": {
-   "rio": 9,
-   "llave": 4,
+   "rio": 38,
+   "llave": 44,
    "riego": 10,
    "suelo": 7,
    "pozos": 8,
@@ -294,7 +354,7 @@
    "fauna": 18
   },
   "Maipú": {
-   "rio": 3,
+   "rio": 37,
    "llave": 4,
    "riego": 34,
    "suelo": 7,
@@ -323,7 +383,7 @@
   },
   "Padre Hurtado": {
    "rio": 3,
-   "llave": 4,
+   "llave": 42,
    "riego": 35,
    "suelo": 7,
    "pozos": 20,
@@ -332,7 +392,7 @@
   },
   "Peñaflor": {
    "rio": 3,
-   "llave": 4,
+   "llave": 41,
    "riego": 24,
    "suelo": 22,
    "pozos": 20,
@@ -346,8 +406,8 @@
    "fauna": 1
   },
   "Pudahuel": {
-   "rio": 3,
-   "llave": 4,
+   "rio": 36,
+   "llave": 40,
    "riego": 12,
    "suelo": 7,
    "pozos": 8,
@@ -373,8 +433,8 @@
    "fauna": 1
   },
   "San Antonio": {
-   "rio": 26,
-   "llave": 27,
+   "rio": 39,
+   "llave": 45,
    "suelo": 7,
    "pozos": 28,
    "sed": 29,
@@ -382,7 +442,7 @@
    "mar": 31
   },
   "San Pedro": {
-   "rio": 3,
+   "rio": 39,
    "llave": 4,
    "suelo": 7,
    "pozos": 8,
@@ -396,8 +456,8 @@
    "fauna": 1
   },
   "Santo Domingo": {
-   "rio": 26,
-   "llave": 27,
+   "rio": 39,
+   "llave": 45,
    "suelo": 7,
    "pozos": 8,
    "sed": 29,
@@ -405,8 +465,8 @@
    "mar": 31
   },
   "Talagante": {
-   "rio": 3,
-   "llave": 4,
+   "rio": 38,
+   "llave": 43,
    "riego": 32,
    "suelo": 22,
    "pozos": 20,
