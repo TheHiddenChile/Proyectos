@@ -142,8 +142,21 @@ for k,o in me['series'].items():
 for e in json.loads((R/'especies.json').read_text('utf8'))['especies']:
     if e['cat'] not in ('CR','EN','VU','NT','LC') or e['amb'] not in ('agua','ribera','mar') or not e['fuentes'] or not all(f[0].startswith('https://') for f in e['fuentes']) or any(len(e[k])!=2 or not all(e[k]) for k in ('n','donde','sabe')): err.append(f"especie {e['sci']}: ficha incompleta")
 import hashlib
-for f in ('textos.js','extras.js','mapa.js','modos.js'):
+for f in ('textos.js','extras.js','mapa.js','modos.js','mapa2d.js','visitas.js'):
     if f'src="{f}?v={hashlib.sha256((R/f).read_bytes()).hexdigest()[:8]}"' not in (R/'index.html').read_text('utf8'): err.append(f'{f} cambió: corre herramientas/version.py')
+# Portugués: cada texto conserva cifras, citas y enlaces del original, y no falta ninguno en los datos
+PT=json.loads((R/'pt.json').read_text('utf8'));sg=lambda x:sorted(re.findall(r'\{[^}]*\}|<a [^>]*>',x));nu=lambda x:sorted(re.findall(r'\d+(?:[.,:]\d+)*',re.sub(r'<[^>]*>|\{[^}]*\}','',x)))
+for a,b in PT.items():
+    if not b or sg(a)!=sg(b) or nu(a)!=nu(b): err.append(f'pt.json: cifras, citas o enlaces distintos en «{a[:60]}»')
+def pares(x):
+    if isinstance(x,dict):
+        for v in x.values(): yield from pares(v)
+    elif isinstance(x,list):
+        if len(x)==2 and all(isinstance(i,str) for i in x) and x[0]!=x[1] and re.search(r'[a-záéíóúñ]{3} [a-záéíóúñ]',x[0]) and not x[0].startswith('http') and not x[1].startswith('http'): yield x[0]
+        else:
+            for v in x: yield from pares(v)
+falta=sorted({t for f in ('datos','vacios','areas','vida','ecos','canales','puntos','especies','compromisos','reportes','recuperacion','resultados','esencial','visita','agua_rural','zonas','fiabilidad','cambios') for t in pares(json.loads((R/f'{f}.json').read_text('utf8'))) if t not in PT})
+for t in falta: avi.append(f'pt.json: falta traducir «{t[:80]}»')
 for x in avi: print('AVISO',x)
 for x in err: print('ERROR',x)
 print('corte',d['corte'],'·',len(d['los_almendros'])+len(d['san_enrique']),'mediciones ·',len(d['eventos']),'eventos');sys.exit(bool(err))

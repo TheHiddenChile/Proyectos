@@ -20,7 +20,7 @@ El nombre "The Hidden Chile" y su logo (`logo_thc.png`, también en `portada.png
 
 ## Material de terceros
 
-Conserva sus propias licencias y créditos, detallados en el [README](README.md) y en "Fuentes y límites" dentro del mapa. La simulación marina y la recopilación de canales provienen de [mapocho_sim](https://github.com/miguelcarcamov/mapocho_sim), GPL-3.0-or-later. La ubicación de los sistemas de agua potable rural proviene de [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data), licencia MIT, © Autores de mapocho-maipo-data.
+Conserva sus propias licencias y créditos, detallados en el [README](README.md) y en "Fuentes y límites" dentro del mapa. La simulación marina y la recopilación de canales provienen de [mapocho_sim](https://github.com/miguelcarcamov/mapocho_sim), GPL-3.0-or-later. La ubicación de los sistemas de agua potable rural y las estaciones y ríos usados para revisar el modelo provienen de [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data), licencia MIT, © Autores de mapocho-maipo-data. El mapa 2D usa [Leaflet](https://leafletjs.com), BSD-2 (`lib/LICENSE-leaflet.txt`).
 
 ## Aviso
 

@@ -125,13 +125,23 @@ Pendiente. La pauta para especialistas está en [REVISION.md](REVISION.md).
 
 © 2026 The Hidden Chile SpA. Creado por José Miguel Aránguiz Cádiz y el Dr. Humberto Rivas Ortega. El diseño, los textos, la clasificación de comunas y el código propios se publican bajo [GPL-3.0 o posterior](LICENSE), con los [términos adicionales de atribución](NOTICE.md). Los datos de terceros conservan las condiciones de su fuente.
 
+## Idiomas
+
+Español, inglés y portugués de Brasil (`?idioma=es`, `en` o `pt`). Español e inglés van en pares dentro del código y los datos. El portugués está en `pt.json`, donde la clave es el texto en español: al cambiar un texto en español hay que cambiar también su clave. Si falta una traducción se ve el español, y `validar.py` lo avisa.
+
+## Mapa 2D y fiabilidad del 3D
+
+`mapa2d.js` muestra los mismos datos sobre un mapa a escala, con regla, coordenadas UTM y vista doble. `herramientas/fiabilidad.py` compara las alturas y el trazado del modelo 3D con las estaciones de la Dirección General de Aguas y la red oficial de ríos, y guarda el resultado en `fiabilidad.json`.
+
+Créditos: [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2). Calles: © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright). Satélite: [Sentinel-2 cloudless 2016](https://cloudless.eox.at) de EOX IT Services GmbH, CC BY 4.0, contiene datos Copernicus Sentinel modificados de 2016. Estaciones y red de ríos: [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data), MIT.
+
 ## Cómo citar
 
 The Hidden Chile SpA, Aránguiz Cádiz, J. M., & Rivas Ortega, H. (2026). *Mapocho al Mar: observatorio ciudadano del derrame* (versión 1.0.0) [mapa interactivo y datos]. https://thehiddenchile.github.io/Proyectos/mapocho-al-mar/
 
 ## Seguridad
 
-La página no usa cookies ni analítica, y no pide datos personales. La comuna que sigues, el idioma y la lectura fácil se guardan solo en tu navegador. Un reporte sale de la página solo si lo envías en el formulario de Google. Sus programas se sirven desde este mismo repositorio, y una política de seguridad de contenido bloquea los de terceros. Lo único externo es la tipografía, de Google Fonts, que recibe la dirección IP del visitante. Para informar una falla, ver [SECURITY.md](SECURITY.md).
+La página no usa cookies y no pide datos personales. Trae un contador de visitas ([GoatCounter](https://www.goatcounter.com), código abierto), apagado mientras `CUENTA` esté vacía en `visitas.js`: registra país o región aproximados, idioma, navegador, pantalla y sitio de origen, y no cuenta a quien pide no ser rastreado. La comuna que sigues, el idioma y la lectura fácil se guardan solo en tu navegador. Un reporte sale de la página solo si lo envías en el formulario de Google. Sus programas se sirven desde este mismo repositorio, y una política de seguridad de contenido bloquea los de terceros. Lo externo son la tipografía, de Google Fonts; los fondos Calles (OpenStreetMap) y Satélite (EOX) del mapa 2D, solo si se abren; y el contador, si está activo. Todos reciben la dirección IP del visitante. Para informar una falla, ver [SECURITY.md](SECURITY.md).
 
 ## Correcciones
 
