@@ -133,7 +133,7 @@ Español, inglés y portugués de Brasil (`?idioma=es`, `en` o `pt`). Español e
 
 `mapa2d.js` muestra los mismos datos sobre un mapa a escala, con regla, coordenadas UTM y vista doble. `herramientas/fiabilidad.py` compara las alturas y el trazado del modelo 3D con las estaciones de la Dirección General de Aguas y la red oficial de ríos, y guarda el resultado en `fiabilidad.json`.
 
-Créditos: [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2). Calles: © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright). Satélite: [Sentinel-2 cloudless 2016](https://cloudless.eox.at) de EOX IT Services GmbH, CC BY 4.0, contiene datos Copernicus Sentinel modificados de 2016. Estaciones y red de ríos: [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data), MIT.
+Créditos: [Leaflet](https://leafletjs.com) 1.9.4 (BSD-2). Calles: © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright). Satélite: [Sentinel-2 cloudless 2016](https://cloudless.eox.at) de EOX IT Services GmbH, CC BY 4.0, contiene datos Copernicus Sentinel modificados de 2016 y 2017. Estaciones y red de ríos: [mapocho-maipo-data](https://github.com/Saryace/mapocho-maipo-data), MIT.
 
 ## Cómo citar
 
