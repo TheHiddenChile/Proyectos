@@ -1,6 +1,96 @@
 {
  "cambios": [
   {
+   "id": "2026-12-31-a",
+   "fecha": "2026-12-31",
+   "comunas": [
+    "Curacaví",
+    "María Pinto",
+    "Maipú",
+    "Pudahuel",
+    "Padre Hurtado",
+    "Peñaflor",
+    "Talagante",
+    "El Monte",
+    "Melipilla"
+   ],
+   "titulo": [
+    "Corregimos por qué se reabrió el riego",
+    "We corrected why irrigation reopened"
+   ],
+   "texto": [
+    "El Gobierno se basó en que los metales volvieron a los niveles históricos del río. Antes decíamos que medían bajo la norma. No es lo mismo: hasta el 26 de diciembre, 68 de 80 muestras de manganeso superaban la norma de riego.",
+    "The government relied on metals returning to the river's historical levels. We had said they were below the standard. It is not the same: up to 26 December, 68 of 80 manganese samples exceeded the irrigation standard."
+   ],
+   "fuente": "https://radio.uchile.cl/2026/12/26/ministra-chomali-asegura-que-el-agua-que-consumimos-en-nuestras-llaves-es-100-segura/"
+  },
+  {
+   "id": "2026-12-31-d",
+   "fecha": "2026-12-31",
+   "comunas": [
+    "Curacaví",
+    "María Pinto",
+    "Maipú",
+    "Pudahuel",
+    "Padre Hurtado",
+    "Peñaflor",
+    "Talagante",
+    "El Monte",
+    "Melipilla"
+   ],
+   "titulo": [
+    "Piden a la Corte frenar la reapertura del riego",
+    "Court asked to halt the irrigation reopening"
+   ],
+   "texto": [
+    "La organización ambiental OLCA recurrió a la Corte de Apelaciones de Santiago. Dice que no se publicó un estudio que respalde la reapertura. El Gobierno sostiene que el agua es segura para regar. No encontré una resolución.",
+    "The environmental group OLCA went to the Santiago Court of Appeals. It says no study supporting the reopening was published. The government maintains the water is safe for irrigation. I found no ruling."
+   ],
+   "fuente": "https://radiojgm.uchile.cl/olca-presenta-recurso-de-proteccion-contra-el-minsal-y-la-dga-por-reabrir-las-bocatomas-del-mapocho-sin-demostrar-que-el-agua-esta-libre-de-contaminacion/"
+  },
+  {
+   "id": "2026-12-31-b",
+   "fecha": "2026-12-31",
+   "comunas": [
+    "Cerro Navia",
+    "Independencia",
+    "Las Condes",
+    "Lo Barnechea",
+    "Maipú",
+    "Padre Hurtado",
+    "Providencia",
+    "Pudahuel",
+    "Quinta Normal",
+    "Recoleta",
+    "Renca",
+    "Santiago",
+    "Vitacura"
+   ],
+   "titulo": [
+    "El humedal del Mapocho está en tribunales",
+    "The Mapocho wetland is in court"
+   ],
+   "texto": [
+    "Nueve reclamaciones piden anular su declaración, en todo o en parte. Entre quienes reclaman están Aguas Andinas, asociaciones de canalistas y agricultores. No encontré el fallo.",
+    "Nine legal claims seek to annul its listing, in full or in part. Those filing include Aguas Andinas, canal associations and farmers. I found no ruling."
+   ],
+   "fuente": "https://tribunalambiental.cl/audiencia-r-605-2026-nueve-reclamaciones-en-contra-de-la-declaracion-del-humedal-urbano-rio-mapocho/"
+  },
+  {
+   "id": "2026-12-31-c",
+   "fecha": "2026-12-31",
+   "comunas": "*",
+   "titulo": [
+    "Suelos agrícolas con cobre alto desde antes",
+    "Farm soils were already high in copper"
+   ],
+   "texto": [
+    "En nueve muestras oficiales, el valor central es 120 mg/kg, frente a 66 en la referencia de la cuenca baja. ACHIPIA lo atribuye a causas anteriores al derrame.",
+    "In nine official samples, the median is 120 mg/kg, against a reference of 66 for the lower basin. ACHIPIA attributes this to causes that predate the spill."
+   ],
+   "fuente": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B015-actualizada-27-12.pdf"
+  },
+  {
    "id": "2026-12-30-a",
    "fecha": "2026-12-30",
    "comunas": "*",

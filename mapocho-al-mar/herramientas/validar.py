@@ -100,7 +100,7 @@ for f,v in ca['caudal'].items():
     if not 0<v<500: err.append(f'caudal {f}: fuera de rango')
 es=json.loads((R/'esencial.json').read_text('utf8'));dia(es['corte'],'esencial')
 for p in es['preguntas']:
-    if p['fuente'] and not p['fuente'].startswith('https://') or any(re.search(r'[<>{}]',x) or not 10<=len(x)<=420 for x in p['pregunta']+p['respuesta']): err.append(f"esencial {p['id']}: texto o fuente inválida")
+    if p['fuente'] and not p['fuente'].startswith('https://') or not p.get('fuente2','https://').startswith('https://') or any(re.search(r'[<>{}]',x) or not 10<=len(x)<=420 for x in p['pregunta']+p['respuesta']): err.append(f"esencial {p['id']}: texto o fuente inválida")
 tu=json.loads((R/'turismo.json').read_text('utf8'))
 for n in tu.get('ribera',[]):
     if n not in {a[0] for a in tu['atractivos']}: err.append(f'turismo ribera {n}: no está en la lista')

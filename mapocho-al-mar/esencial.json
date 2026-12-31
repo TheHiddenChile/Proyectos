@@ -47,10 +47,11 @@
     "Can I eat vegetables from the area?"
    ],
    "respuesta": [
-    "El 26 de diciembre el Ministerio de Salud levantó la restricción a la venta de lechugas, salvo en el predio donde se halló una muestra contaminada. Lava los alimentos con agua de la llave, nunca del río. Solo encontré resultados completos de 12 verduras.",
-    "On 26 December the Health Ministry lifted the restriction on lettuce sales, except at the farm where a contaminated sample was found. Wash food with tap water, never river water. I found full results for only 12 vegetables."
+    "El 26 de diciembre el Ministerio de Salud levantó la restricción a la venta de lechugas, salvo en el predio donde se halló una muestra contaminada. Lávalas con abundante agua de la llave, nunca del río. No está demostrado que el detergente, el vinagre o el bicarbonato quiten los metales. Solo encontré resultados completos de 12 verduras.",
+    "On 26 December the Health Ministry lifted the restriction on lettuce sales, except at the farm where a contaminated sample was found. Wash them well with tap water, never river water. Detergent, vinegar and baking soda have not been shown to remove metals. I found full results for only 12 vegetables."
    ],
    "fuente": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/",
+   "fuente2": "https://quimica.uchile.cl/noticias/248900/rio-mapocho-la-ciencia-frente-a-la-contaminacion-sus-efectos-y-desafios",
    "ver": null
   },
   {
@@ -78,6 +79,20 @@
    ],
    "fuente": null,
    "ver": "t"
+  },
+  {
+   "id": "almeja",
+   "pregunta": [
+    "¿Pueden las almejas limpiar el río?",
+    "Can clams clean the river?"
+   ],
+   "respuesta": [
+    "De metales, no. En acuarios, una almeja chilena de agua dulce redujo en promedio 72% las bacterias fecales en 12 horas. Pero el director del ensayo dice que los metales del Mapocho probablemente la estresarían o matarían, y que la solución real es controlar la fuente. Otro estudio, en seis lagos, la propone para vigilar el agua, porque acumula metales como el manganeso.",
+    "Not of metals. In aquariums, a Chilean freshwater clam cut fecal bacteria by 72% on average in 12 hours. But the head of the trial says the metals in the Mapocho would probably stress or kill it, and that the real solution is to control the source. Another study, in six lakes, proposes it for monitoring water, because it builds up metals such as manganese."
+   ],
+   "fuente": "https://www.elmostrador.cl/agenda-pais/agenda-sustentable/2026/12/29/chile-es-una-almeja-la-solucion-a-la-contaminacion",
+   "fuente2": "https://www.mdpi.com/2073-4441/17/21/3079",
+   "ver": null
   },
   {
    "id": "ahora",
