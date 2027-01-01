@@ -53,6 +53,7 @@ La fecha de corte está en `datos.json`. Cada actualización se propone en un *p
 - `modos.js`: vista general y vista profesional, y controles plegables del mapa. `?modo=pro` abre la profesional.
 - `resultados.json`: análisis tomados, anunciados u ordenados que aún no se publican, con su fecha esperada.
 - `caudal.json`: caudal medio diario del Mapocho en Los Almendros.
+- `pulso.json`: sensores de la DGA por hora y muestras desde 1980 en Los Almendros. Se crea con `herramientas/pulso.py`.
 - `zonas.json`: contornos simplificados de las áreas de `areas.json` y una franja a su alrededor.
 - `especies.json`: especies destacadas, con categoría de conservación, si viven solo en Chile, dónde se registraron y su fuente.
 - `ecos.json`: siete ecosistemas y las aguas subterráneas, con su zona, lo medido, tres plazos y sus fuentes; y observaciones de iNaturalist de 2025 y 2026.

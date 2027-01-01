@@ -1,6 +1,20 @@
 {
  "cambios": [
   {
+   "id": "2027-01-01-a",
+   "fecha": "2027-01-01",
+   "comunas": "*",
+   "titulo": [
+    "Nuevo: el pulso del río y su historia desde 1980",
+    "New: the river's pulse and its history since 1980"
+   ],
+   "texto": [
+    "Sensores de la DGA hora por hora y 45 años de muestras en Los Almendros. El manganeso ya superaba la norma de riego en 49 de 77 muestras antes del derrame, pero nunca en los niveles de diciembre.",
+    "Water authority sensors hour by hour and 45 years of samples at Los Almendros. Manganese already exceeded the irrigation standard in 49 of 77 samples before the spill, but never at December's levels."
+   ],
+   "fuente": "https://mapas2.mop.gob.cl/"
+  },
+  {
    "id": "2026-12-31-f",
    "fecha": "2026-12-31",
    "comunas": "*",

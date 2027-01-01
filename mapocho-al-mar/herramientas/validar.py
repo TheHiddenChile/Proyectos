@@ -98,6 +98,13 @@ ca=json.loads((R/'caudal.json').read_text('utf8'))
 for f,v in ca['caudal'].items():
     dia(f,'caudal')
     if not 0<v<500: err.append(f'caudal {f}: fuera de rango')
+pu=json.loads((R/'pulso.json').read_text('utf8'));dia(pu['corte'],'pulso');s_=pu['sensores']
+if not len(s_['ce'])==len(s_['ph'])==len(s_['tu']): err.append('pulso: series de distinto largo')
+for k,a,b in (('ce',0,5000),('ph',0,14),('tu',0,20000)):
+    if any(v is not None and not a<=v<=b for v in s_[k]): err.append(f'pulso {k}: fuera de rango')
+for k in ('mn','cu'):
+    h_=pu['historia'][k]
+    if h_['n']!=len(h_['muestras']) or h_['max']!=max(x[1] for x in h_['muestras']): err.append(f'pulso {k}: resumen no calza con las muestras')
 es=json.loads((R/'esencial.json').read_text('utf8'));dia(es['corte'],'esencial')
 for p in es['preguntas']:
     if p['fuente'] and not p['fuente'].startswith('https://') or not all(p.get(k,'https://').startswith('https://') for k in ('fuente2','fuente3')) or any(re.search(r'[<>{}]',x) or not 10<=len(x)<=420 for x in p['pregunta']+p['respuesta']): err.append(f"esencial {p['id']}: texto o fuente inválida")
