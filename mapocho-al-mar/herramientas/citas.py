@@ -6,6 +6,8 @@ import json,re,sys,unicodedata
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
 F=r'''
+DF|https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y|Diario Financiero|=|Diario Financiero|2027|1 de enero|[Gobierno reporta 18 medidas de mitigación terminadas en Los Bronces]|
+DUP|https://duplos.cl/actualidad/crisis-mapocho-daniel-mas-anglo-american-12-medidas-pendientes-los-bronces/300954/2027/01/01/|Duplos|=|Duplos|2027|1 de enero|Crisis del Mapocho: Gobierno confirma 12 medidas pendientes de Anglo American|
 RM|https://www.gob.cl/reportemapocho/|Gobierno de Chile|Government of Chile|Gobierno de Chile|2026|recuperado el 29 de diciembre|Reporte Mapocho|
 SMA|https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536|SMA|=|Superintendencia del Medio Ambiente|2026||Expediente MP-016-2026: medidas provisionales|Sistema Nacional de Información de Fiscalización Ambiental
 SMA2|https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797|SMA|=|Superintendencia del Medio Ambiente|2026||Expediente D-310-2026: procedimiento sancionatorio|Sistema Nacional de Información de Fiscalización Ambiental
