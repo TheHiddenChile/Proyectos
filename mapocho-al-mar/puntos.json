@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-30",
+ "corte": "2027-01-01",
  "fuentes": {
   "SMA": [
    "SMA, con muestras de la empresa",
@@ -153,8 +153,8 @@
     "SMA"
    ],
    "ultimo": [
-    2,
-    "2026-12-31",
+    2.1,
+    "2027-01-01",
     "RM"
    ]
   },

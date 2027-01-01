@@ -1,6 +1,34 @@
 {
  "cambios": [
   {
+   "id": "2027-01-01-c",
+   "fecha": "2027-01-01",
+   "comunas": "*",
+   "titulo": [
+    "18 de las 30 medidas terminadas",
+    "18 of 30 measures completed"
+   ],
+   "texto": [
+    "El Gobierno informa que a Anglo American le faltan 12 de las 30 medidas exigidas. La emergencia sigue.",
+    "The government reports that Anglo American still has 12 of the 30 required measures to complete. The emergency is not over."
+   ],
+   "fuente": "https://duplos.cl/actualidad/crisis-mapocho-daniel-mas-anglo-american-12-medidas-pendientes-los-bronces/300954/2027/01/01/"
+  },
+  {
+   "id": "2027-01-01-b",
+   "fecha": "2027-01-01",
+   "comunas": "*",
+   "titulo": [
+    "El manganeso marca 0,416 mg/L",
+    "Manganese reads 0.416 mg/L"
+   ],
+   "texto": [
+    "Es la medición del 1 de enero a las 7:00 en San Enrique. El 31 había marcado 0,400. Es agua del río sin tratar y aún duplica la norma de riego.",
+    "This is the 1 January reading at 7:00 at San Enrique. On the 31st it was 0.400. It is untreated river water and still twice the irrigation standard."
+   ],
+   "fuente": "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+  },
+  {
    "id": "2027-01-01-a",
    "fecha": "2027-01-01",
    "comunas": "*",

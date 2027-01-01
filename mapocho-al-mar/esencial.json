@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-31",
+ "corte": "2027-01-01",
  "preguntas": [
   {
    "id": "que",
@@ -102,8 +102,8 @@
     "Is it getting better?"
    ],
    "respuesta": [
-    "El manganeso del río bajó mucho desde el 20 de diciembre. El 29 volvió a subir, por deshielos que arrastraron restos del derrame según el Gobierno, y luego bajó otra vez. El 31 marcó 0,400 mg/L, el doble de la norma de riego.",
-    "River manganese has fallen a lot since 20 December. It rose again on the 29th, which the government blames on snowmelt carrying remains of the spill, and then fell once more. On the 31st it was 0.400 mg/L, twice the irrigation standard."
+    "El manganeso del río bajó mucho desde el 20 de diciembre. El 29 volvió a subir, por deshielos que arrastraron restos del derrame según el Gobierno, y luego bajó otra vez. El 1 de enero marcó 0,416 mg/L, el doble de la norma de riego.",
+    "River manganese has fallen a lot since 20 December. It rose again on the 29th, which the government blames on snowmelt carrying remains of the spill, and then fell once more. On 1 January it was 0.416 mg/L, twice the irrigation standard."
    ],
    "fuente": "https://www.gob.cl/reportemapocho/",
    "ver": null,
