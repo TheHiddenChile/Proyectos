@@ -268,6 +268,18 @@
    "Entre el 20 y el 24 de diciembre, las plantas y redes de San Antonio, Santo Domingo y Cuncumén midieron a lo más 0,03 mg/L de manganeso. El límite es 0,1.",
    "From 20 to 24 December, the plants and networks of San Antonio, Santo Domingo and Cuncumén measured at most 0.03 mg/L of manganese. The limit is 0.1.",
    "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
+  ],
+  [
+   "P",
+   "Muestras del INTA del 21 de diciembre. Suelo regado: 0,294 mg/kg de manganeso soluble, cerca de 7 veces la referencia sin riego. Lechugas: cobre y zinc bajo el límite. Chile no tiene norma de metales en suelo agrícola.",
+   "INTA samples from 21 December. Irrigated soil: 0.294 mg/kg of soluble manganese, about 7 times the unirrigated reference. Lettuces: copper and zinc below the limit. Chile has no standard for metals in farm soil.",
+   "https://inta.uchile.cl/noticias/249056/inta-entrega-primeros-resultados-de-analisis-de-agua-suelo-y-hortalizas"
+  ],
+  [
+   "P",
+   "Muestras del INTA del 21 de diciembre. Suelo regado: 0,071 mg/kg de manganeso soluble, frente a 0,045 en la referencia sin riego. Lechugas: cobre y zinc bajo el límite. Chile no tiene norma de metales en suelo agrícola.",
+   "INTA samples from 21 December. Irrigated soil: 0.071 mg/kg of soluble manganese, against 0.045 in the unirrigated reference. Lettuces: copper and zinc below the limit. Chile has no standard for metals in farm soil.",
+   "https://inta.uchile.cl/noticias/249056/inta-entrega-primeros-resultados-de-analisis-de-agua-suelo-y-hortalizas"
   ]
  ],
  "comunas": {
@@ -294,7 +306,7 @@
   "Curacaví": {
    "llave": 4,
    "riego": 34,
-   "suelo": 7,
+   "suelo": 46,
    "pozos": 8
   },
   "El Monte": {
@@ -365,7 +377,7 @@
   "María Pinto": {
    "llave": 4,
    "riego": 34,
-   "suelo": 19,
+   "suelo": 47,
    "pozos": 20
   },
   "Melipilla": {

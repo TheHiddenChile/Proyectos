@@ -1,6 +1,37 @@
 {
  "cambios": [
   {
+   "id": "2026-12-31-f",
+   "fecha": "2026-12-31",
+   "comunas": "*",
+   "titulo": [
+    "El manganeso baja a 0,400 mg/L",
+    "Manganese falls to 0.400 mg/L"
+   ],
+   "texto": [
+    "Es la medición del 31 de diciembre en San Enrique. El 30 había marcado 0,485. Es agua del río sin tratar y aún duplica la norma de riego.",
+    "This is the 31 December reading at San Enrique. On the 30th it was 0.485. It is untreated river water and still twice the irrigation standard."
+   ],
+   "fuente": "https://www.gob.cl/reportemapocho/"
+  },
+  {
+   "id": "2026-12-31-e",
+   "fecha": "2026-12-31",
+   "comunas": [
+    "Curacaví",
+    "María Pinto"
+   ],
+   "titulo": [
+    "Primeros resultados del INTA en agua, suelo y lechugas",
+    "First INTA results for water, soil and lettuces"
+   ],
+   "texto": [
+    "El 21 de diciembre, el agua de riego en Curacaví tenía 2,526 mg/L de manganeso, 12,6 veces la norma. En María Pinto estaba bajo el límite. En 11 lechugas, cobre y zinc cumplían. Son pocas muestras, previas a la reapertura.",
+    "On 21 December, irrigation water in Curacaví had 2.526 mg/L of manganese, 12.6 times the standard. In María Pinto it was below the limit. Copper and zinc met the limit in 11 lettuces. Few samples, taken before the reopening."
+   ],
+   "fuente": "https://inta.uchile.cl/noticias/249056/inta-entrega-primeros-resultados-de-analisis-de-agua-suelo-y-hortalizas"
+  },
+  {
    "id": "2026-12-31-a",
    "fecha": "2026-12-31",
    "comunas": [

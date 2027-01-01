@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-29",
+ "corte": "2026-12-31",
  "unidad": "mg/L de manganeso",
  "los_almendros": {
   "2026-11-24": 0.51,
@@ -68,7 +68,9 @@
   "2026-12-26": 0.601,
   "2026-12-27": 0.47,
   "2026-12-28": 0.391,
-  "2026-12-29": 0.582
+  "2026-12-29": 0.582,
+  "2026-12-30": 0.485,
+  "2026-12-31": 0.4
  },
  "fuente_san_enrique": "https://www.gob.cl/reportemapocho/",
  "dga_los_almendros": {
@@ -208,6 +210,13 @@
    "es": "Se conoce el recuento de la Superintendencia del Medio Ambiente: al menos 17 derrames o aportes desde el 25 de noviembre. Ordena vigilar hasta la desembocadura del Maipo.",
    "en": "The environmental regulator's count becomes known: at least 17 spills or inflows since 25 November. It orders monitoring down to the mouth of the Maipo.",
    "fuente": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tarde": false,
+   "es": "El manganeso baja a 0,400 mg/L en San Enrique, el doble de la norma de riego. El día anterior marcó 0,485. Lleva cinco días bajo 0,6, la línea para volver a captar agua potable.",
+   "en": "Manganese falls to 0.400 mg/L at San Enrique, twice the irrigation standard. It was 0.485 the day before. It has been below 0.6, the line for drawing drinking water again, for five days.",
+   "fuente": "https://www.gob.cl/reportemapocho/"
   }
  ]
 }

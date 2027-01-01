@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-30",
+ "corte": "2026-12-31",
  "preguntas": [
   {
    "id": "que",
@@ -47,12 +47,13 @@
     "Can I eat vegetables from the area?"
    ],
    "respuesta": [
-    "El 26 de diciembre el Ministerio de Salud levantó la restricción a la venta de lechugas, salvo en el predio donde se halló una muestra contaminada. Lávalas con abundante agua de la llave, nunca del río. No está demostrado que el detergente, el vinagre o el bicarbonato quiten los metales. Solo encontré resultados completos de 12 verduras.",
-    "On 26 December the Health Ministry lifted the restriction on lettuce sales, except at the farm where a contaminated sample was found. Wash them well with tap water, never river water. Detergent, vinegar and baking soda have not been shown to remove metals. I found full results for only 12 vegetables."
+    "El 26 de diciembre se levantó la restricción a la venta de lechugas, salvo en un predio. Lávalas con abundante agua de la llave, nunca del río: no está demostrado que detergente, vinagre o bicarbonato quiten los metales. El INTA analizó 11 lechugas de Curacaví y María Pinto: cobre y zinc cumplen. Son pocas y previas a la reapertura del riego: pide cautela, sobre todo en embarazadas y niños menores de cinco años.",
+    "On 26 December the restriction on lettuce sales was lifted, except at one farm. Wash them well with tap water, never river water: detergent, vinegar and baking soda are not proven to remove metals. INTA tested 11 lettuces from Curacaví and María Pinto: copper and zinc met the limit. They are few and predate the irrigation reopening: it asks for caution, above all for pregnant women and children under five."
    ],
    "fuente": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/",
    "fuente2": "https://quimica.uchile.cl/noticias/248900/rio-mapocho-la-ciencia-frente-a-la-contaminacion-sus-efectos-y-desafios",
-   "ver": null
+   "ver": null,
+   "fuente3": "https://inta.uchile.cl/noticias/249056/inta-entrega-primeros-resultados-de-analisis-de-agua-suelo-y-hortalizas"
   },
   {
    "id": "mar",
@@ -101,11 +102,12 @@
     "Is it getting better?"
    ],
    "respuesta": [
-    "El manganeso del río bajó mucho desde el 20 de diciembre, pero el 29 volvió a subir y marcó casi tres veces la norma de riego. El Gobierno lo atribuye a deshielos que arrastraron restos del derrame.",
-    "River manganese has fallen a lot since 20 December, but on the 29th it rose again to almost three times the irrigation standard. The government blames snowmelt that carried remains of the spill."
+    "El manganeso del río bajó mucho desde el 20 de diciembre. El 29 volvió a subir, por deshielos que arrastraron restos del derrame según el Gobierno, y luego bajó otra vez. El 31 marcó 0,400 mg/L, el doble de la norma de riego.",
+    "River manganese has fallen a lot since 20 December. It rose again on the 29th, which the government blames on snowmelt carrying remains of the spill, and then fell once more. On the 31st it was 0.400 mg/L, twice the irrigation standard."
    ],
-   "fuente": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/",
-   "ver": null
+   "fuente": "https://www.gob.cl/reportemapocho/",
+   "ver": null,
+   "fuente2": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
   }
  ]
 }
