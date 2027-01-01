@@ -1452,5 +1452,10 @@
 "fecha_hora": "data_hora",
 "conductividad_max_uS_cm": "condutividade_max_uS_cm",
 "pH_min": "pH_min",
-"turbiedad_max_NTU": "turbidez_max_NTU"
+"turbiedad_max_NTU": "turbidez_max_NTU",
+"Este mapa aún no tiene datos de este día": "Este mapa ainda não tem dados deste dia",
+"Último dato del río: hace {n} días": "Último dado do rio: há {n} dias",
+"El último dato del río tiene {n} días.": "O último dado do rio tem {n} dias.",
+"La situación puede haber cambiado. Antes de decidir, revisa el <a href=\"https://www.gob.cl/reportemapocho/\" target=\"_blank\" rel=\"noopener\">Reporte Mapocho</a> del Gobierno.": "A situação pode ter mudado. Antes de decidir, consulte o <a href=\"https://www.gob.cl/reportemapocho/\" target=\"_blank\" rel=\"noopener\">Reporte Mapocho</a> do Governo.",
+"<b>Quién lo hace.</b> The Hidden Chile SpA, una empresa de turismo con interés en que estos lugares se visiten. Por eso cada cierre y cada reapertura lleva su fuente. No es una fuente oficial.": "<b>Quem faz.</b> The Hidden Chile SpA, uma empresa de turismo com interesse em que estes lugares sejam visitados. Por isso cada fechamento e cada reabertura traz sua fonte. Não é uma fonte oficial."
 }

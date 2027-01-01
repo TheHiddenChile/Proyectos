@@ -12,7 +12,8 @@ Un aporte de The Hidden Chile SpA, creado por [José Miguel Aránguiz Cádiz](ht
 
 - 61 comunas de tres regiones: 21 con vínculo con el agua del derrame, 11 por vigilar y 29 cubiertas solo por la alerta sanitaria y la emergencia agrícola de la Región Metropolitana.
 - Ríos, canales de riego, bocatomas y origen del agua potable.
-- Línea de tiempo del 25 de noviembre de 2026 al 7 de enero de 2027.
+- Línea de tiempo desde el 25 de noviembre de 2026. Avanza sola: llega al menos diez días más allá del último dato.
+- Un aviso automático cuando la última medición del río tiene más de dos días.
 - Qué falta medir: ocho tipos de medición en 32 comunas, con su fuente y una solicitud de transparencia lista para copiar.
 - El mar, separando medición, simulación y escenario.
 - Áreas protegidas y parques, con su contorno y su relación con el agua.
